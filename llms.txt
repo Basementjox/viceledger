@@ -1,0 +1,22 @@
+# Vice Ledger
+
+> Ad-free GTA VI Leonida economy companion: Chapter 2-4 money runs, Marked Bills and fence cut crew splits, car fence checker, and encrypted local backups.
+
+Vice Ledger is a free, unofficial fan-made web app for GTA VI Story Mode. It is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.
+
+Official URL: https://viceledger.uk/
+
+## Pages
+
+- [Vice Ledger](https://viceledger.uk/): Live Story Mode tools for money runs, fence cuts, marked bills, car fence checks, crew splits, and encrypted local backups.
+- [Guide](https://viceledger.uk/guide/): How to use Vice Ledger for Chapter 2-4 money runs, fence cuts, crew splits, car checks and bankroll tools.
+- [New players](https://viceledger.uk/new-players/): Fan-made starter guide for new GTA VI players: the setting, characters, map and first-hours tips.
+- [Privacy](https://viceledger.uk/privacy/): How Vice Ledger handles data on your device, crew share links, encrypted backups, and private reports.
+
+## Notes
+
+- Official URL: https://viceledger.uk/
+- Free to use, with no pop-up video adverts and no sign-in wall.
+- Unofficial fan-made, not affiliated with Rockstar Games or Take-Two Interactive.
+- Vice Ledger is a web app. There is no official Vice Ledger app on the App Store.
+- Numbers stay on the device unless the player exports a file or copies a crew share link.

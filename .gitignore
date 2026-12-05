@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.wrangler/
+.cf-pages/
+dist/
+build/
+.cache/
+*.pem
+*.key
+.DS_Store

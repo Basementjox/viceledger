@@ -1,0 +1,499 @@
+<!doctype html>
+<html lang="en-GB" data-theme="dark" data-nogate>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://viceledger.uk/new-players/">
+<meta property="og:url" content="https://viceledger.uk/new-players/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vice Ledger">
+<meta property="og:title" content="New to GTA VI? A Fan-Made Starter Guide - Vice Ledger">
+<meta property="og:description" content="Fan-made starter guide for new GTA VI players: where the game stands on 5 December 2026, Leonida and Vice City, the main characters, the map, first-hours tips, money and settings.">
+<meta property="og:image" content="https://viceledger.uk/icons/icon-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="New to GTA VI? A Fan-Made Starter Guide - Vice Ledger">
+<meta name="twitter:description" content="Fan-made starter guide for new GTA VI players: where the game stands on 5 December 2026, Leonida and Vice City, the main characters, the map, first-hours tips, money and settings.">
+<meta name="theme-color" content="#070B12">
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" href="/icons/icon-192.png" sizes="192x192" type="image/png">
+<link rel="icon" href="/icons/icon-512.png" sizes="512x512" type="image/png">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<script src="/vl-boot.js"></script>
+<title>New to GTA VI? A Fan-Made Starter Guide - Vice Ledger</title>
+<meta name="description" content="Fan-made starter guide for new GTA VI players: where the game stands on 5 December 2026, Leonida and Vice City, the main characters, the map, first-hours tips, money and settings.">
+<style id="vice-ledger-css">
+:root, :root[data-theme="dark"], :root[data-theme="auto"] {
+  --bg: #070B12;
+  --card: rgba(13, 20, 33, 0.84);
+  --card2: rgba(20, 31, 49, 0.92);
+  --tx: #ECF4FF;
+  --mut: #9FB2CC;
+  --line: rgba(122, 248, 238, 0.17);
+  --sep: rgba(34, 230, 214, 0.44);
+  --teal: #22E6D6;
+  --teal-tx: #7AF8EE;
+  --teal-soft: rgba(34, 230, 214, 0.13);
+  --pink: #FF5C9A;
+  --pink-soft: rgba(255, 92, 154, 0.14);
+  --yel: #FFC247;
+  --yel-soft: rgba(255, 194, 71, 0.14);
+  --grn: #4CE89A;
+  --grn-soft: rgba(76, 232, 154, 0.14);
+  --on-acc: #041318;
+  --sh: 0 20px 44px -16px rgba(0, 0, 0, 0.78), inset 0 1px 0 rgba(122, 248, 238, 0.22);
+  --sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+  --disp: var(--sans);
+  --r: 20px;
+  --tap: 60px;
+  color-scheme: dark;
+  background: #070B12;
+}
+@media (prefers-color-scheme: light) {
+  :root[data-theme="auto"] {
+    --bg: #EEF3F9; --card: rgba(255, 255, 255, 0.95); --card2: #E4ECF5;
+    --tx: #0B1626; --mut: #3E5067; --line: rgba(11, 22, 38, 0.14); --sep: rgba(8, 122, 116, 0.42);
+    --teal: #087A74; --teal-tx: #065F5B; --teal-soft: rgba(8, 122, 116, 0.11);
+    --pink: #AD1857; --pink-soft: rgba(173, 24, 87, 0.1);
+    --yel: #7A4F00; --yel-soft: #FFF4D6; --grn: #0A6634; --grn-soft: #DCF5E7;
+    --on-acc: #FFFFFF; --sh: 0 12px 28px -12px rgba(11, 22, 38, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+    color-scheme: light; background: #EEF3F9;
+  }
+}
+:root[data-theme="light"] {
+  --bg: #EEF3F9; --card: rgba(255, 255, 255, 0.95); --card2: #E4ECF5;
+  --tx: #0B1626; --mut: #3E5067; --line: rgba(11, 22, 38, 0.14); --sep: rgba(8, 122, 116, 0.42);
+  --teal: #087A74; --teal-tx: #065F5B; --teal-soft: rgba(8, 122, 116, 0.11);
+  --pink: #AD1857; --pink-soft: rgba(173, 24, 87, 0.1);
+  --yel: #7A4F00; --yel-soft: #FFF4D6; --grn: #0A6634; --grn-soft: #DCF5E7;
+  --on-acc: #FFFFFF; --sh: 0 12px 28px -12px rgba(11, 22, 38, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  color-scheme: light; background: #EEF3F9;
+}
+*, *::before, *::after { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+[hidden], .hide { display: none !important; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--tx); font: 16px/1.55 var(--sans); letter-spacing: -0.01em; min-height: 100vh; }
+body::before {
+  content: ""; position: fixed; inset: 0; z-index: -2; pointer-events: none;
+  background:
+    radial-gradient(ellipse 75% 45% at 15% -5%, rgba(34, 230, 214, 0.14), transparent 65%),
+    radial-gradient(ellipse 65% 40% at 88% 4%, rgba(255, 92, 154, 0.11), transparent 65%),
+    linear-gradient(rgba(122, 248, 238, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(122, 248, 238, 0.03) 1px, transparent 1px), var(--bg);
+  background-size: auto, auto, 36px 36px, 36px 36px, auto;
+}
+:root[data-theme="light"] body::before {
+  background:
+    radial-gradient(ellipse 75% 45% at 15% -5%, rgba(8, 122, 116, 0.08), transparent 65%),
+    radial-gradient(ellipse 65% 40% at 88% 4%, rgba(173, 24, 87, 0.06), transparent 65%),
+    linear-gradient(rgba(11, 22, 38, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(11, 22, 38, 0.03) 1px, transparent 1px), var(--bg);
+  background-size: auto, auto, 36px 36px, 36px 36px, auto;
+}
+@media (prefers-color-scheme: light) {
+  :root[data-theme="auto"] body::before {
+    background:
+      radial-gradient(ellipse 75% 45% at 15% -5%, rgba(8, 122, 116, 0.08), transparent 65%),
+      radial-gradient(ellipse 65% 40% at 88% 4%, rgba(173, 24, 87, 0.06), transparent 65%),
+      linear-gradient(rgba(11, 22, 38, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(11, 22, 38, 0.03) 1px, transparent 1px), var(--bg);
+    background-size: auto, auto, 36px 36px, 36px 36px, auto;
+  }
+}
+body::after {
+  content: ""; position: fixed; inset: 0; pointer-events: none; z-index: -1;
+  background: repeating-linear-gradient(180deg, rgba(255, 255, 255, 0.014) 0 1px, transparent 1px 4px);
+}
+:root[data-theme="light"] body::after { display: none; }
+a { color: var(--teal-tx); text-underline-offset: 0.18em; }
+:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 16px 16px calc(88px + env(safe-area-inset-bottom, 0px)); }
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 6px 0 18px; border-bottom: 1px solid var(--line); }
+.brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: var(--tx); }
+.vl-mark { position: relative; display: inline-flex; align-items: center; flex-shrink: 0; }
+.vl-mark img { display: block; width: 40px; height: 40px; border-radius: 11px; border: 1px solid var(--sep); }
+.brand-txt strong { display: block; font-family: var(--mono); font-size: 21px; font-weight: 800; letter-spacing: 0.04em; line-height: 1.05; color: var(--tx); }
+.brand-txt span { display: block; font-family: var(--mono); font-size: 11.5px; color: var(--teal-tx); font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; margin-top: 3px; }
+.top-acts { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.sync-pill { display: inline-flex; align-items: center; gap: 8px; min-height: var(--tap); padding: 0 15px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); backdrop-filter: blur(12px); font-family: var(--mono); font-size: 12.5px; font-weight: 700; color: var(--mut); }
+.sync-dot { width: 8px; height: 8px; border-radius: 999px; background: var(--teal); box-shadow: 0 0 8px var(--teal); flex-shrink: 0; }
+.sync-dot[data-sync="syncing"] { background: var(--yel); box-shadow: 0 0 8px var(--yel); }
+.pill-btn { min-height: var(--tap); padding: 0 18px; border-radius: 999px; border: 1px solid var(--sep); background: var(--card); backdrop-filter: blur(12px); color: var(--tx); font: 700 13.5px/1 var(--sans); cursor: pointer; }
+.pill-btn:hover { border-color: var(--teal); }
+@media (max-width: 520px) {
+  .top-acts { flex: 1 1 100%; width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; min-width: 0; }
+  .top-acts .sync-pill, .top-acts .pill-btn, .top-acts .theme-wrap { min-width: 0; width: 100%; }
+  .top-acts .theme-wrap { display: flex; }
+  .top-acts .theme-wrap .pill-btn { width: 100%; flex: 1 1 auto; min-width: 0; }
+  .top-acts .sync-pill, .top-acts .pill-btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: 44px; height: auto; padding: 8px 12px; font-size: 12.5px; line-height: 1.2;
+    white-space: nowrap; box-sizing: border-box;
+  }
+  .top-acts .sync-pill { font-size: 12px; gap: 6px; }
+}
+.share-banner { margin: 18px 0 0; padding: 16px 18px; border-radius: 18px; background: var(--card2); border: 1.5px solid var(--teal); box-shadow: var(--sh); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.share-banner.warn { border-color: var(--yel); background: var(--yel-soft); }
+.share-banner-copy { flex: 1 1 280px; }
+.share-banner-copy strong { display: block; font-size: 15.5px; color: var(--teal-tx); margin-bottom: 3px; }
+.share-banner.warn .share-banner-copy strong { color: var(--yel); }
+.share-banner-copy p { margin: 0; font-size: 14px; color: var(--tx); }
+.share-banner-acts { display: flex; flex-wrap: wrap; gap: 8px; }
+.share-banner-acts .btn { width: auto; margin: 0; min-height: 50px; padding: 0 16px; font-size: 14.5px; }
+body.vl-readonly .pane input, body.vl-readonly .pane select, body.vl-readonly .pane textarea,
+body.vl-readonly .pane .chip, body.vl-readonly .pane .rm-slot, body.vl-readonly #addYourItemBtn, body.vl-readonly #addTheirItemBtn { opacity: 0.72; pointer-events: none; }
+.wipe-alert { margin: 18px 0 0; padding: 14px 18px; border-radius: 16px; background: var(--yel-soft); border: 1px solid var(--yel); border-left: 4px solid var(--yel); color: var(--tx); font-size: 14.5px; line-height: 1.45; }
+.wipe-alert strong { color: var(--yel); font-weight: 800; }
+.hero { margin: 16px 0 20px; padding: 24px 20px; border-radius: var(--r); background: linear-gradient(135deg, var(--teal-soft), transparent 52%), linear-gradient(225deg, var(--pink-soft), transparent 56%), var(--card); backdrop-filter: blur(14px); border: 1px solid var(--sep); box-shadow: var(--sh); display: grid; gap: 18px; }
+@media (min-width: 840px) { .hero { grid-template-columns: 1.3fr 0.7fr; align-items: center; padding: 28px 30px; } }
+.kicker { display: inline-block; padding: 5px 12px; border-radius: 999px; background: var(--teal-soft); border: 1px solid var(--sep); color: var(--teal-tx); font-family: var(--mono); font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 10px; }
+.hero h1 { margin: 0 0 10px; font-family: var(--disp); font-size: clamp(24px, 4.4vw, 36px); font-weight: 800; letter-spacing: -0.025em; line-height: 1.12; color: var(--tx); }
+.hero p { margin: 0; color: var(--mut); max-width: 60ch; font-size: 15px; }
+.stat-bento { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.mini-stat { background: var(--card2); border: 1px solid var(--line); border-radius: 16px; padding: 14px; }
+.mini-stat small { display: block; font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--mut); font-weight: 700; }
+.mini-stat strong { display: block; margin-top: 6px; font-family: var(--mono); font-size: 21px; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--teal-tx); }
+.tabs { display: flex; gap: 8px; overflow-x: auto; padding: 2px 0 16px; scrollbar-width: none; }
+.tabs::-webkit-scrollbar { display: none; }
+.tab-btn { flex: none; min-height: var(--tap); padding: 0 20px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); backdrop-filter: blur(12px); color: var(--tx); font: 700 14.5px/1 var(--sans); cursor: pointer; }
+.tab-btn[aria-selected="true"] { background: var(--teal); color: var(--on-acc); border-color: transparent; box-shadow: 0 0 20px rgba(34, 230, 214, 0.28); }
+:root[data-theme="light"] .tab-btn[aria-selected="true"] { box-shadow: none; }
+.pane { display: none; }
+.pane.active { display: block; }
+.grid-2 { display: grid; gap: 18px; }
+@media (min-width: 860px) { .grid-2 { grid-template-columns: 1.06fr 0.94fr; align-items: start; } .grid-2.equal { grid-template-columns: 1fr 1fr; } }
+.card { background: var(--card); backdrop-filter: blur(14px); border: 1px solid var(--line); border-radius: var(--r); padding: 24px 20px; box-shadow: var(--sh); }
+.card-spaced { margin-bottom: 18px; }
+.card h1 { margin: 0 0 12px; font-size: clamp(24px, 4vw, 32px); font-weight: 800; letter-spacing: -0.02em; }
+.card h2 { margin: 0 0 6px; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; }
+.privacy-copy h2 { margin-top: 22px; }
+.privacy-copy p { margin: 0 0 12px; color: var(--mut); }
+.sub { margin: 0 0 18px; color: var(--mut); font-size: 14px; }
+.row-between { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; }
+.preset-list { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.chip { min-height: var(--tap); padding: 8px 15px; border-radius: 14px; border: 1px solid var(--line); background: var(--card2); color: var(--tx); font: 700 13.5px/1.25 var(--sans); cursor: pointer; text-align: left; }
+.chip[aria-pressed="true"] { border-color: var(--teal); background: var(--teal-soft); color: var(--teal-tx); }
+.fld { margin-bottom: 14px; }
+.fld label { display: flex; justify-content: space-between; gap: 8px; font-weight: 700; font-size: 14.5px; margin-bottom: 6px; }
+.fld input[type="number"], .fld input[type="text"], .fld input[type="email"], .fld input[type="url"], .fld input[type="password"], .fld textarea, .fld select {
+  width: 100%; min-height: var(--tap); padding: 0 15px; border-radius: 14px; border: 1px solid var(--line); background: var(--card2); color: var(--tx); font: 600 16px/1 var(--sans); font-variant-numeric: tabular-nums;
+}
+.fld textarea { min-height: 120px; padding: 14px 15px; line-height: 1.45; resize: vertical; }
+.fld input:focus, .fld select:focus, .fld textarea:focus { outline: none; border-color: var(--teal); box-shadow: 0 0 0 3px var(--teal-soft); }
+.fld input[type="range"] { width: 100%; height: 44px; accent-color: var(--teal); cursor: pointer; }
+.result-panel { background: linear-gradient(180deg, var(--teal-soft), transparent 140px), var(--card2); border: 1px solid var(--sep); border-radius: 18px; padding: 20px; }
+.big-num { font-family: var(--mono); font-size: clamp(30px, 6vw, 44px); font-weight: 800; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: var(--teal-tx); margin: 6px 0 12px; }
+.note-line { margin: 0 0 14px; font-size: 13.5px; color: var(--mut); }
+.kv-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 11px 0; border-top: 1px solid var(--line); font-size: 14.5px; font-variant-numeric: tabular-nums; }
+.kv-row.first { border-top: 0; }
+.kv-row.tight-bottom { padding-bottom: 0; }
+.kv-row strong { font-family: var(--mono); font-size: 15.5px; text-align: right; }
+.badge { display: inline-flex; align-items: center; padding: 5px 12px; border-radius: 999px; font-family: var(--mono); font-weight: 700; font-size: 12px; background: var(--teal-soft); color: var(--teal-tx); border: 1px solid var(--line); }
+.badge.win { background: var(--grn-soft); color: var(--grn); }
+.badge.warn { background: var(--yel-soft); color: var(--yel); }
+.badge.pink { background: var(--pink-soft); color: var(--pink); }
+.btn { display: inline-flex; align-items: center; justify-content: center; width: 100%; min-height: var(--tap); padding: 0 22px; border-radius: 15px; border: 1px solid transparent; background: var(--teal); color: var(--on-acc); font: 800 15.5px/1.2 var(--sans); cursor: pointer; text-decoration: none; margin-top: 12px; }
+.btn.sec { background: var(--card2); color: var(--tx); border: 1px solid var(--sep); }
+.split-acts { display: grid; gap: 10px; margin-top: 14px; }
+@media (min-width: 560px) { .split-acts { grid-template-columns: 1fr 1fr; } .split-acts .btn.full-span { grid-column: 1 / -1; } }
+.split-acts .btn { margin-top: 0; }
+.verdict-banner { margin-bottom: 18px; padding: 18px 20px; border-radius: var(--r); background: var(--card); backdrop-filter: blur(14px); border: 1px solid var(--sep); box-shadow: var(--sh); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.verdict-banner strong { font-size: 21px; font-weight: 800; letter-spacing: -0.02em; }
+.swap-slot { background: var(--card2); border: 1px solid var(--line); border-radius: 16px; padding: 14px; margin-bottom: 12px; }
+.swap-slot select { width: 100%; min-height: var(--tap); padding: 0 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--tx); font: 600 14.5px/1 var(--sans); margin-bottom: 10px; }
+.swap-slot-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 14px; font-variant-numeric: tabular-nums; }
+.rm-slot { min-height: var(--tap); padding: 0 16px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--mut); font: 700 13px/1 var(--sans); cursor: pointer; }
+.side-total { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; align-items: baseline; font-variant-numeric: tabular-nums; }
+.side-total strong { font-family: var(--mono); font-size: 26px; font-weight: 800; color: var(--teal-tx); }
+.crew-row { background: var(--card2); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; }
+.crew-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-weight: 700; margin-bottom: 8px; font-size: 14px; font-variant-numeric: tabular-nums; }
+.crew-name-in { width: 100%; min-height: 48px; padding: 0 12px; margin-bottom: 8px; border-radius: 11px; border: 1px solid var(--line); background: var(--card); color: var(--tx); font: 600 15px/1 var(--sans); }
+.crew-name-in:focus { outline: none; border-color: var(--teal); }
+.chk-card { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: var(--tap); padding: 12px 15px; border-radius: 14px; border: 1px solid var(--line); background: var(--card2); margin-bottom: 10px; cursor: pointer; }
+.chk-card:has(input:checked) { border-color: var(--teal); background: var(--teal-soft); }
+.chk-left { display: flex; align-items: center; gap: 12px; }
+.chk-card input[type="checkbox"] { width: 24px; height: 24px; accent-color: var(--teal); flex-shrink: 0; }
+.rp-grid { display: grid; gap: 14px; }
+@media (min-width: 720px) { .rp-grid { grid-template-columns: repeat(3, 1fr); } }
+.rp-card { background: var(--card2); border: 1px solid var(--line); border-radius: 18px; padding: 18px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; }
+.rp-card.featured { border-color: var(--pink); box-shadow: inset 0 2px 0 var(--pink); }
+.rp-card h3 { margin: 10px 0 4px; font-size: 18px; }
+.rp-card p { margin: 0; font-size: 13.5px; color: var(--mut); }
+.tag-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.split-subhead { margin: 16px 0 8px; font-family: var(--mono); font-size: 12.5px; font-weight: 800; color: var(--teal-tx); text-transform: uppercase; letter-spacing: 0.06em; }
+.notice { margin-top: 12px; padding: 12px 14px; border-radius: 12px; background: var(--teal-soft); border: 1px solid var(--teal); color: var(--tx); font-size: 14px; font-weight: 650; }
+.notice.err { background: var(--pink-soft); border-color: var(--pink); }
+.save-card { margin-top: 18px; }
+.save-line { margin: 0 0 16px; color: var(--mut); font-size: 14.5px; }
+.bak-grid { display: grid; gap: 16px; margin-bottom: 16px; }
+@media (min-width: 860px) { .bak-grid { grid-template-columns: 1fr 1fr; } }
+.bak-box { background: var(--card2); border: 1px solid var(--sep); border-radius: 16px; padding: 18px; }
+.bak-box h3 { margin: 0 0 6px; font-size: 17px; }
+.bak-warn { margin: 0 0 14px; padding: 10px 12px; border-radius: 11px; background: var(--yel-soft); border-left: 3px solid var(--yel); color: var(--tx); font-size: 13.5px; font-weight: 650; }
+.plain-box { padding-top: 16px; border-top: 1px solid var(--line); }
+.plain-box p { margin: 0 0 10px; font-size: 13.5px; color: var(--mut); }
+.save-acts { display: flex; flex-wrap: wrap; gap: 10px; }
+.save-acts .btn { flex: 1 1 180px; width: auto; margin: 0; }
+.install-tip { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 14.5px; color: var(--mut); }
+.install-tip strong { color: var(--tx); }
+.install-tip p { margin: 4px 0 10px; }
+h1[tabindex="-1"]:focus { outline: none; }
+.age-gate { display: none; }
+html.vl-gate .age-gate { display: flex; position: fixed; inset: 0; z-index: 100; align-items: center; justify-content: center; padding: 20px; background: var(--bg); }
+html.vl-gate body { overflow: hidden; }
+.age-card { width: 100%; max-width: 440px; padding: 30px 24px 24px; border-radius: 24px; border: 1px solid var(--sep); background: var(--card2); box-shadow: var(--sh); color: var(--tx); }
+.age-card h2 { font-size: 28px; line-height: 1.1; margin: 0 0 10px; }
+.age-card p { margin: 0 0 16px; }
+.age-kicker { font-family: var(--mono); color: var(--teal-tx); font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+.age-small { color: var(--mut); font-size: 13px; margin-top: 14px !important; margin-bottom: 0 !important; }
+.age-acts { display: grid; gap: 10px; }
+.age-acts .btn { width: 100%; margin: 0; }
+.theme-wrap { position: relative; flex-shrink: 0; }
+.theme-menu { display: none; position: absolute; right: 0; top: 100%; flex-direction: column; gap: 4px; margin-top: 8px; min-width: 168px; padding: 8px; background: var(--card2); border: 1px solid var(--sep); border-radius: 14px; box-shadow: var(--sh); z-index: 20; }
+.theme-wrap.is-open .theme-menu { display: flex; }
+.theme-opt { min-height: 44px; padding: 0 14px; border-radius: 10px; border: 1px solid transparent; background: transparent; color: var(--tx); font: 650 15px/1 var(--sans); text-align: left; cursor: pointer; }
+.theme-opt[aria-selected="true"] { background: var(--teal); color: var(--on-acc); }
+.report-card { margin: 28px 0 0; }
+.report-card .sub { margin-bottom: 16px; }
+.hp-field { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.foot { margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 13px; color: var(--mut); line-height: 1.55; }
+.foot-links { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 0 0 14px; }
+.foot-links a { color: var(--tx); font-weight: 650; }
+.bm-quote { display: none; }
+:root[data-theme="bigman"] {
+  --bg: #0B0F15; --card: rgba(244, 241, 234, 0.04); --card2: rgba(244, 241, 234, 0.07);
+  --tx: #F4F1EA; --mut: rgba(244, 241, 234, 0.76); --line: rgba(212, 175, 90, 0.22); --sep: rgba(212, 175, 90, 0.45);
+  --teal: #D4AF5A; --teal-tx: #E5C472; --teal-soft: rgba(212, 175, 90, 0.13);
+  --pink: #E08A7A; --pink-soft: rgba(224, 138, 122, 0.14); --yel: #D4AF5A; --yel-soft: rgba(212, 175, 90, 0.13);
+  --grn: #9AD9A8; --grn-soft: rgba(154, 217, 168, 0.13); --on-acc: #0B0F15;
+  --sh: 0 18px 40px -18px rgba(0, 0, 0, 0.82); --disp: Georgia, "Iowan Old Style", "Times New Roman", serif;
+  background: #0B0F15; color-scheme: dark;
+}
+:root[data-theme="bigman"] body::before { background: radial-gradient(ellipse 70% 40% at 50% -10%, rgba(212, 175, 90, 0.08), transparent 70%), #0B0F15; }
+:root[data-theme="bigman"] body::after { display: none; }
+:root[data-theme="bigman"] .brand-txt strong { font-family: var(--disp); font-weight: 400; font-size: 24px; color: #D4AF5A; letter-spacing: 0.05em; }
+:root[data-theme="bigman"] .hero h1, :root[data-theme="bigman"] .card h1, :root[data-theme="bigman"] .card h2, :root[data-theme="bigman"] .age-card h2 { font-family: var(--disp); font-weight: 400; letter-spacing: 0; }
+:root[data-theme="bigman"] .bm-quote { display: block; margin: 14px 0 0; padding-left: 14px; border-left: 2px solid #D4AF5A; color: #D4AF5A; font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 17px; }
+:root[data-theme="bigman"] .card, :root[data-theme="bigman"] .hero, :root[data-theme="bigman"] .verdict-banner, :root[data-theme="bigman"] .sync-pill, :root[data-theme="bigman"] .pill-btn, :root[data-theme="bigman"] .tab-btn { backdrop-filter: none; }
+:root[data-theme="bigman"] .tab-btn[aria-selected="true"] { box-shadow: none; }
+
+@font-face {
+  font-family: "Fredoka";
+  src: url("/fonts/Fredoka.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+@media (prefers-reduced-transparency: reduce) { .card, .hero, .verdict-banner, .sync-pill, .pill-btn, .tab-btn { backdrop-filter: none; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; animation: none !important; } }
+
+html.vl-gate[data-theme] .age-gate { position: fixed; z-index: 100; }
+.skip-link { position: absolute; left: 12px; top: -80px; z-index: 200; padding: 12px 18px; border-radius: 12px; background: var(--teal); color: var(--on-acc); font-weight: 800; text-decoration: none; }
+.skip-link:focus { top: 12px; }
+a.pill-btn { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
+.fld.fld-tight { margin-top: 14px; margin-bottom: 0; }
+
+.faq-list { margin-top: 6px; }
+.faq-item { padding: 14px 0; border-top: 1px solid var(--line); }
+.faq-item:first-child { border-top: 0; padding-top: 4px; }
+.faq-item h3 { margin: 0 0 6px; font-size: 16px; font-weight: 800; letter-spacing: -0.02em; color: var(--teal-tx); }
+.faq-item p { margin: 0; color: var(--tx); font-size: 15px; line-height: 1.55; }
+</style>
+<style id="vl-guide-css">
+.guide-copy > p, .guide-copy > ul, .guide-copy > ol { max-width: 76ch; }
+.guide-copy h2 { margin: 30px 0 8px; scroll-margin-top: 16px; }
+.guide-copy h3 { margin: 18px 0 6px; font-size: 17px; font-weight: 800; }
+.guide-copy p, .guide-copy li { color: var(--mut); }
+.guide-copy li { margin: 0 0 8px; }
+.guide-copy ul, .guide-copy ol { padding-left: 1.3em; margin: 0 0 14px; }
+.guide-copy strong { color: var(--tx); }
+.guide-copy .callout { max-width: 76ch; margin: 16px 0 0; padding: 12px 14px; border-radius: 12px; background: var(--teal-soft); border: 1px solid var(--sep); color: var(--tx); font-size: 14.5px; }
+.guide-nav { margin: 22px 0 0; padding: 16px; border: 1px solid var(--line); border-radius: 16px; background: var(--card2); }
+.guide-copy .guide-nav .toc-h { margin: 0 0 10px; font-size: 16px; }
+.guide-nav ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); max-width: none; }
+.guide-nav li { margin: 0; }
+.guide-nav a { display: flex; align-items: center; min-height: 44px; padding: 8px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); color: var(--tx); font-weight: 650; text-decoration: none; }
+.guide-nav a:hover { border-color: var(--teal); }
+.table-wrap { overflow-x: auto; margin: 10px 0 16px; border: 1px solid var(--line); border-radius: 14px; }
+.table-wrap table { border-collapse: collapse; width: 100%; min-width: 600px; font-size: 14.5px; }
+.table-wrap caption { text-align: left; padding: 10px 12px; color: var(--mut); font-size: 13.5px; }
+.table-wrap th, .table-wrap td { padding: 10px 12px; text-align: left; vertical-align: top; border-top: 1px solid var(--line); color: var(--mut); }
+.table-wrap thead th { background: var(--card2); color: var(--tx); font-weight: 750; }
+.table-wrap tbody th { color: var(--tx); font-weight: 700; }
+.table-wrap .num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.table-wrap .tag { display: inline-block; margin-top: 4px; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--sep); background: var(--teal-soft); color: var(--teal-tx); font: 700 11.5px/1.4 var(--mono); }
+.guide-copy .run-list { list-style: none; max-width: none; margin: 12px 0 16px; padding: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); }
+.guide-copy .run-card { margin: 0; padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--card2); }
+.run-card h3 { margin: 0 0 6px; font-size: 16.5px; color: var(--tx); }
+.run-card h3 .tag { display: inline-block; margin-left: 4px; vertical-align: 2px; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--sep); background: var(--teal-soft); color: var(--teal-tx); font: 700 11.5px/1.4 var(--mono); }
+.run-card p { margin: 0 0 10px; font-size: 14.5px; }
+.run-card dl { margin: 0; display: grid; gap: 4px; }
+.run-card dl div { display: flex; justify-content: space-between; gap: 12px; padding: 5px 0; border-top: 1px solid var(--line); font-size: 14.5px; }
+.run-card dt { color: var(--mut); }
+.run-card dd { margin: 0; color: var(--tx); font-variant-numeric: tabular-nums; text-align: right; }
+.cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+.cta-row .btn { width: auto; flex: 1 1 220px; margin-top: 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="top">
+    <a class="brand" href="/">
+      <span class="vl-mark" aria-hidden="true">
+        <img src="/icons/icon-192.png" width="40" height="40" alt="">
+      </span>
+      <span class="brand-txt">
+        <strong>VICE LEDGER</strong>
+        <span>Zero Ads · Zero Scalping</span>
+      </span>
+    </a>
+    <nav class="top-acts" aria-label="Site">
+      <a class="pill-btn" href="/">Open the ledger</a>
+      <a class="pill-btn" href="/guide/">Guide</a>
+      <a class="pill-btn" href="/privacy/">Privacy</a>
+    </nav>
+  </header>
+  <main id="main">
+  <article class="card guide-copy" id="new-players">
+    <span class="kicker">New players</span>
+    <h1>New to GTA VI? A fan-made starter guide</h1>
+    <p>This page is for people who are new to Grand Theft Auto VI, or new to the series. It covers where the game stands, where it is set, who is in it, the map, a few first-hours tips, how money works, and the settings worth knowing. It is fan-made and unofficial, written in our own words, and it avoids story spoilers. Last checked on 5 December 2026.</p>
+    <div class="callout" role="note"><strong>Not affiliated.</strong> Vice Ledger is an unofficial player-made utility. It is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. We use no Rockstar logos, fonts or screenshots. Where a fact comes from Rockstar's own promotional text, the page says so.</div>
+
+    <nav class="guide-nav" aria-label="On this page">
+      <h2 class="toc-h">On this page</h2>
+      <ul>
+        <li><a href="#status">Where the game stands</a></li>
+        <li><a href="#setting">The setting: Leonida</a></li>
+        <li><a href="#characters">The characters</a></li>
+        <li><a href="#map">The map</a></li>
+        <li><a href="#first-hours">First hours tips</a></li>
+        <li><a href="#money">Money, and Vice Ledger</a></li>
+        <li><a href="#controls">Controls and settings</a></li>
+        <li><a href="#online">Story and online</a></li>
+        <li><a href="#unsure">What we could not confirm</a></li>
+        <li><a href="#sources">Sources</a></li>
+      </ul>
+    </nav>
+
+    <h2 id="status">Where the game stands</h2>
+    <p>As of 5 December 2026, Grand Theft Auto VI is out.</p>
+    <ul>
+      <li><strong>Released:</strong> 19 November 2026. Rockstar's launch announcement says it is available worldwide.</li>
+      <li><strong>Platforms:</strong> PlayStation 5 and Xbox Series X|S.</li>
+      <li><strong>Mode:</strong> single-player. Rockstar's pre-order announcement described it as a single-player experience, and the console store listings use the same wording (reported by Variety and others).</li>
+      <li><strong>PC:</strong> we found no announcement of a PC version.</li>
+      <li><strong>Online:</strong> we found no announcement of an online mode (more on that below).</li>
+      <li><strong>Age:</strong> Rockstar's site carries a mature content warning that lists intense violence, strong language, and use of drugs and alcohol, among others. It is a game for adults.</li>
+    </ul>
+    <p>For context, the release history was: announced in December 2023 for 2025, then moved to 26 May 2026, then moved again to 19 November 2026. That history comes from Rockstar's own Newswire posts and no longer matters for when you can play.</p>
+
+    <h2 id="setting">The setting: Leonida</h2>
+    <p>The game takes place in Leonida, a fictional US state, and brings back modern-day Vice City. Rockstar's tagline for it is "Vice City, USA". Picture neon-lit city streets and cruise ships, island bars, alligator swamps, run-down seaside motels, farmland and wild backwoods, all inside one state. The next sections name the six areas Rockstar has described.</p>
+
+    <h2 id="characters">The characters</h2>
+    <p>You follow two leads, Jason Duval and Lucia Caminos. In Rockstar's official blurb, an easy score goes wrong and they end up on the dark side of the sunniest place in America, caught up in a criminal conspiracy that stretches across Leonida. They have to rely on each other to get out. The short profiles below paraphrase Rockstar's promotional character pages. They set up the early story only.</p>
+    <ul class="run-list">
+<li class="run-card"><h3>Jason Duval <span class="tag">Lead</span></h3><p>Grew up around grifters and crooks, spent time in the Army, then ended up in the Keys working for local drug runners. Rockstar says he wants an easy life, but things keep getting harder.</p></li>
+<li class="run-card"><h3>Lucia Caminos <span class="tag">Lead</span></h3><p>Her father taught her to fight as soon as she could walk. Fighting for her family got her sent to the Leonida Penitentiary. She is out now and wants the good life her mum has dreamed of since their days in Liberty City.</p></li>
+<li class="run-card"><h3>Brian Heder <span class="tag">Supporting</span></h3><p>An old-school drug runner from the Keys, with a boat yard and a wife called Lori. He lets Jason live rent-free in return for help with local shakedowns.</p></li>
+<li class="run-card"><h3>Cal Hampton <span class="tag">Supporting</span></h3><p>Jason's friend and another of Brian's associates. He likes to stay home, listen in on Coast Guard chatter and believe most of what he reads online.</p></li>
+<li class="run-card"><h3>Raul Bautista <span class="tag">Supporting</span></h3><p>A seasoned bank robber who is always looking for people willing to take big risks for big rewards.</p></li>
+<li class="run-card"><h3>Boobie Ike <span class="tag">Supporting</span></h3><p>A Vice City local legend who turned street life into a business empire covering property, a strip club and a recording studio.</p></li>
+<li class="run-card"><h3>Dre'Quan Priest <span class="tag">Supporting</span></h3><p>A hustler who always wanted to work in music and now runs Only Raw Records. Boobie is his business partner.</p></li>
+<li class="run-card"><h3>Real Dimez <span class="tag">Supporting</span></h3><p>Bae-Luxe and Roxy, friends since school who turned shaking down dealers into rap tracks and social media fame. They are signed to Only Raw Records.</p></li>
+    </ul>
+
+    <h2 id="map">The map</h2>
+    <p>Rockstar names six areas on its "Only in Leonida" page. Most have their own tagline, and the printable Leonida map is a free download from the Media section of Rockstar's official game site.</p>
+    <ul class="run-list">
+<li class="run-card"><h3>Vice City <span class="tag">Everything in Excess</span></h3><p>The big, glamorous city. Rockstar mentions the pastel art deco hotels and white sand of Ocean Beach, the bakeries of Little Cuba, the Tisha-Wocka flea market and the VC Port cruise terminal.</p></li>
+<li class="run-card"><h3>Leonida Keys <span class="tag">Gateway to Paradise</span></h3><p>A tropical island chain where life is easy and the bars are loaded, right next to some of the most beautiful and dangerous water around. Jason works here.</p></li>
+<li class="run-card"><h3>Grassrivers <span class="tag">Welcome to the Wetlands</span></h3><p>Mangrove swamp country. Gators are the famous attraction, but Rockstar promises worse predators and stranger finds.</p></li>
+<li class="run-card"><h3>Port Gellhorn <span class="tag">Live Hard</span></h3><p>Leonida's forgotten coast: cheap motels, closed attractions and empty strip malls, plus a newer economy built on cheap booze, painkillers and energy drinks.</p></li>
+<li class="run-card"><h3>Ambrosia</h3><p>Industrial, old-fashioned country. The Allied Crystal sugar refinery provides the jobs and a local biker gang provides almost everything else.</p></li>
+<li class="run-card"><h3>Mount Kalaga</h3><p>A national landmark by the northern border with hunting, fishing and off-road trails, and remote backwoods where people live far from the authorities.</p></li>
+    </ul>
+    <p>Vice Ledger's built-in methods already mention Port Gellhorn (Chapter 2 cars and the Starlet Motel), so you will meet that name in the app too.</p>
+
+    <h2 id="first-hours">First hours tips</h2>
+    <p>These tips come from the official IGN guide to the game (which Rockstar links from its launch announcement) and from Rock Paper Shotgun. They contain only light spoilers.</p>
+    <ul>
+      <li><strong>The story is told in chapters.</strong> You make more money as you unlock more mechanics, so what works early is different from what works later.</li>
+      <li><strong>Cash in your pocket is at risk.</strong> You can only carry $20,000 in cash. If you die or get arrested you lose money, so bank spare cash as soon as you can. Before you have a bank account, Jason can keep money in a stash under his bedroom floorboards.</li>
+      <li><strong>Get BuckMe going.</strong> The BuckMe banking app arrives with the story mission named Buck Me. Use its ATM Finder, deposit what you carry, and note that the account is shared between Jason and Lucia.</li>
+      <li><strong>Use Focus Mode when looting.</strong> On the default PlayStation controls it is L3 and R3 together. It highlights nearby valuables: green is cash, purple is drugs, gold is jewelry and yellow is collectibles.</li>
+      <li><strong>Check what a fence will pay.</strong> Fences buy stolen goods at different prices. Carry some goods and hover over a fence's map icon to see an offer. In Chapter 1 the early fences take goods through a box and pay you a little later.</li>
+      <li><strong>Plan your stick-ups.</strong> Robbing a shop always brings the police. IGN suggests wearing a disguise first, and keeping a spare outfit in your vehicle's trunk (up to five) to help shake a wanted level.</li>
+      <li><strong>Mind the Chapter 1 cash warning.</strong> See the next section.</li>
+    </ul>
+
+    <h2 id="money">Money, and Vice Ledger</h2>
+    <p>Money is where Vice Ledger comes in. Here is how the game's money rules line up with the app's tools.</p>
+    <div class="callout" role="note"><strong>Chapter 1 cash reset.</strong> IGN and Rock Paper Shotgun both report that at the end of Chapter 1 you lose your pocket cash, your stash and your BuckMe balance, apart from what you put in the Family Savings account. Family Savings holds up to $5,000 in Chapter 1 and you cannot take it back out. Spend the rest on things you keep, such as weapons and clothes, before the point of no return (the mission called Tourist Trap, according to Rock Paper Shotgun). Vice Ledger's Chapter 1 Cash Notice says the same thing.</div>
+    <div class="table-wrap" role="region" aria-label="Game money ideas and matching Vice Ledger tools, scrollable" tabindex="0">
+      <table>
+        <caption>What the game does and which Vice Ledger tool helps</caption>
+        <thead><tr><th scope="col">In the game</th><th scope="col">Vice Ledger tool</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">From Chapter 2 you can sell stolen cars to Moses in Port Gellhorn. IGN says to scan a car with the WAiNK app for an estimate, and that Moses pays the full estimate for cars in top condition and less as damage grows.</th><td>Chapter Runs has the Ch. 2 Moses Car Fence method. Car Fence Check lets you compare delivery conditions such as mint, scuffed and smashed.</td></tr>
+          <tr><th scope="row">Illegal Operations and stick-ups give you cash, drugs and jewelry to fence. Different fences pay different amounts.</th><td>Fence &amp; Marked Bills shows what is left after the fence cut, dye loss and your setup costs.</td></tr>
+          <tr><th scope="row">You need cash for weapons, gear and rent, and Chapter 1 money does not carry over.</th><td>Story Bankroll lists gear costs and shows how many hours of play it takes to fund them.</td></tr>
+          <tr><th scope="row">Better ways to sell stolen goods open up in Chapter 3 and later, according to IGN.</th><td>Chapter Runs includes the Ch. 3 and Ch. 4 methods, and you can type in your own numbers.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>One honest note: GTA VI is single-player, so the crew split tool is optional. Use the 1 player mode for solo hauls, and use crew splits when you share a haul with friends outside the game. The app's figures are starting numbers, so change them to match what you see in your own game. Open <a href="/">Vice Ledger</a> to try the tools, or read the <a href="/guide/">full Vice Ledger guide</a>.</p>
+
+    <h2 id="controls">Controls and settings</h2>
+    <p>Open the pause menu and choose Settings. Rockstar's support pages list these tabs: Control Scheme, Controller, Gameplay, Display, UI, Camera, Audio and Account. Use Restore Default at the bottom of the screen to undo changes.</p>
+    <ul>
+      <li><strong>Three control schemes:</strong> Default, Classic and Left-Handed. The Control Scheme tab has layouts for on foot, aiming, melee, vehicles, aircraft, bicycle, swimming and parachute.</li>
+      <li><strong>Tune the sticks:</strong> look and aim sensitivity, dead zones and inverted controls are in the Controller tab, along with vibration and DualSense features on PS5.</li>
+      <li><strong>Make it easier if you want:</strong> Rockstar lists Accessible Combat (adjusts enemy health and damage), Reduced Vehicle Damage, Simplified Minigames, adjustable Aim Assist, Drive-By Assist and Auto Drive.</li>
+      <li><strong>Input help:</strong> you can switch hold inputs to taps, shorten hold times, and change the inputs for fishing and Focus Mode.</li>
+      <li><strong>Reading and hearing:</strong> colorblind modes, text and HUD size, subtitles and captions with a background and speaker names, mono audio, screen narration and audio description. Narration and audio description are English only.</li>
+      <li><strong>Comfort:</strong> motion blur, camera shake and effect intensity can all be turned down, and there are high-contrast shaders.</li>
+    </ul>
+    <p>Rockstar says these can be set the first time you launch the game and changed at any time.</p>
+
+    <h2 id="online">Story and online</h2>
+    <p>GTA VI launched as a single-player game. As far as we could find on 5 December 2026, neither Rockstar nor Take-Two has announced an online mode, a name for one or a date. Take-Two has said it will keep supporting the older GTA Online (reported by several outlets), so that remains the way to play online in the series for now. Vice Ledger's free Online economy sheet list, on tab 5 of the app, is for the day an online mode opens. Nothing is promised until Rockstar announces it.</p>
+
+    <h2 id="unsure">What we could not confirm</h2>
+    <ul>
+      <li>Whether a PC version is planned. We found no announcement.</li>
+      <li>Whether, when or how an online mode will arrive.</li>
+      <li>The size of the map. Rockstar has not published a figure.</li>
+      <li>The total length of the story or the exact number of chapters. We only describe what the guides we read cover.</li>
+      <li>Money values beyond Chapter 2 in the game itself. Vice Ledger's later-chapter figures are the app's own starting numbers.</li>
+    </ul>
+
+    <h2 id="sources">Sources</h2>
+    <p>Checked on 5 December 2026. Everything here is paraphrased, with a few short taglines quoted.</p>
+    <ul>
+      <li>Rockstar Games, official game site: <a href="https://www.rockstargames.com/VI" rel="noopener">rockstargames.com/VI</a> (status, platforms, official blurb, content warning).</li>
+      <li>Rockstar Games, Only in Leonida: <a href="https://www.rockstargames.com/VI/only-in-leonida" rel="noopener">rockstargames.com/VI/only-in-leonida</a> (character and area descriptions, written as promotional text).</li>
+      <li>Rockstar Newswire, "Grand Theft Auto VI Now Available", 19 November 2026: <a href="https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available" rel="noopener">launch announcement</a>.</li>
+      <li>Rockstar Newswire, "Grand Theft Auto VI is Now Set to Launch November 19, 2026", 6 November 2025: <a href="https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026" rel="noopener">release date post</a>.</li>
+      <li>Rockstar Support: <a href="https://support.rockstargames.com/en-US/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings" rel="noopener">How to change Grand Theft Auto VI settings</a> and <a href="https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features" rel="noopener">Accessibility Features</a>.</li>
+      <li>IGN, official GTA 6 guide: <a href="https://www.ign.com/wikis/gta-6/Best_Ways_to_Make_Money" rel="noopener">Best Ways to Make Money</a> (cash limit, BuckMe, fences, Focus Mode, Moses, stick-ups).</li>
+      <li>Rock Paper Shotgun: <a href="https://www.rockpapershotgun.com/gta-6-how-to-keep-your-money-at-end-of-chapter-1" rel="noopener">How to keep your money at end of Chapter 1</a>.</li>
+      <li>Variety, 24 June 2026: <a href="https://variety.com/2026/gaming/news/gta-6-price-single-player-pre-orders-1236789407/" rel="noopener">GTA 6 price and single-player announcement</a>.</li>
+    </ul>
+
+    <div class="cta-row">
+      <a class="btn" href="/">Open Vice Ledger</a>
+      <a class="btn sec" href="/guide/">How to use Vice Ledger</a>
+    </div>
+  </article>
+  </main>
+  <footer class="foot">
+    <p class="foot-links"><a href="/guide/">Guide</a> <a href="/new-players/">New players</a> <a href="/privacy/">Privacy</a> <a href="/#faq">Questions</a> <a href="/#report">Report a dodgy site</a></p>
+    <p>Unofficial player-made utility. Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto and related marks belong to their respective owners.</p>
+  </footer>
+</div>
+</body>
+</html>

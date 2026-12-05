@@ -1,0 +1,1960 @@
+<!doctype html>
+<html lang="en-GB" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://viceledger.uk/">
+<meta property="og:url" content="https://viceledger.uk/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vice Ledger">
+<meta property="og:title" content="Vice Ledger - GTA VI Story Economy, Fence Cuts &amp; Crew Split">
+<meta property="og:description" content="Ad-free GTA VI Leonida economy companion: Chapter 2-4 money runs, Marked Bills and fence cut crew splits, car fence checker, and encrypted local backups.">
+<meta property="og:image" content="https://viceledger.uk/icons/icon-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Vice Ledger - GTA VI Story Economy, Fence Cuts &amp; Crew Split">
+<meta name="twitter:description" content="Ad-free GTA VI Leonida economy companion: Chapter 2-4 money runs, Marked Bills and fence cut crew splits, car fence checker, and encrypted local backups.">
+<meta name="theme-color" content="#070B12">
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" href="/icons/icon-192.png" sizes="192x192" type="image/png">
+<link rel="icon" href="/icons/icon-512.png" sizes="512x512" type="image/png">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Vice Ledger">
+<script src="/vl-boot.js"></script>
+<title>Vice Ledger - GTA VI Story Economy, Fence Cuts &amp; Crew Split</title>
+<meta name="description" content="Ad-free GTA VI Leonida economy companion: Chapter 2-4 money runs, Marked Bills and fence cut crew splits, car fence checker, and encrypted local backups.">
+<style id="vice-ledger-css">
+:root, :root[data-theme="dark"], :root[data-theme="auto"] {
+  --bg: #070B12;
+  --card: rgba(13, 20, 33, 0.84);
+  --card2: rgba(20, 31, 49, 0.92);
+  --tx: #ECF4FF;
+  --mut: #9FB2CC;
+  --line: rgba(122, 248, 238, 0.17);
+  --sep: rgba(34, 230, 214, 0.44);
+  --teal: #22E6D6;
+  --teal-tx: #7AF8EE;
+  --teal-soft: rgba(34, 230, 214, 0.13);
+  --pink: #FF5C9A;
+  --pink-soft: rgba(255, 92, 154, 0.14);
+  --yel: #FFC247;
+  --yel-soft: rgba(255, 194, 71, 0.14);
+  --grn: #4CE89A;
+  --grn-soft: rgba(76, 232, 154, 0.14);
+  --on-acc: #041318;
+  --sh: 0 20px 44px -16px rgba(0, 0, 0, 0.78), inset 0 1px 0 rgba(122, 248, 238, 0.22);
+  --sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+  --disp: var(--sans);
+  --r: 20px;
+  --tap: 60px;
+  color-scheme: dark;
+  background: #070B12;
+}
+@media (prefers-color-scheme: light) {
+  :root[data-theme="auto"] {
+    --bg: #EEF3F9; --card: rgba(255, 255, 255, 0.95); --card2: #E4ECF5;
+    --tx: #0B1626; --mut: #3E5067; --line: rgba(11, 22, 38, 0.14); --sep: rgba(8, 122, 116, 0.42);
+    --teal: #087A74; --teal-tx: #065F5B; --teal-soft: rgba(8, 122, 116, 0.11);
+    --pink: #AD1857; --pink-soft: rgba(173, 24, 87, 0.1);
+    --yel: #7A4F00; --yel-soft: #FFF4D6; --grn: #0A6634; --grn-soft: #DCF5E7;
+    --on-acc: #FFFFFF; --sh: 0 12px 28px -12px rgba(11, 22, 38, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+    color-scheme: light; background: #EEF3F9;
+  }
+}
+:root[data-theme="light"] {
+  --bg: #EEF3F9; --card: rgba(255, 255, 255, 0.95); --card2: #E4ECF5;
+  --tx: #0B1626; --mut: #3E5067; --line: rgba(11, 22, 38, 0.14); --sep: rgba(8, 122, 116, 0.42);
+  --teal: #087A74; --teal-tx: #065F5B; --teal-soft: rgba(8, 122, 116, 0.11);
+  --pink: #AD1857; --pink-soft: rgba(173, 24, 87, 0.1);
+  --yel: #7A4F00; --yel-soft: #FFF4D6; --grn: #0A6634; --grn-soft: #DCF5E7;
+  --on-acc: #FFFFFF; --sh: 0 12px 28px -12px rgba(11, 22, 38, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  color-scheme: light; background: #EEF3F9;
+}
+*, *::before, *::after { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+[hidden], .hide { display: none !important; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--tx); font: 16px/1.55 var(--sans); letter-spacing: -0.01em; min-height: 100vh; }
+body::before {
+  content: ""; position: fixed; inset: 0; z-index: -2; pointer-events: none;
+  background:
+    radial-gradient(ellipse 75% 45% at 15% -5%, rgba(34, 230, 214, 0.14), transparent 65%),
+    radial-gradient(ellipse 65% 40% at 88% 4%, rgba(255, 92, 154, 0.11), transparent 65%),
+    linear-gradient(rgba(122, 248, 238, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(122, 248, 238, 0.03) 1px, transparent 1px), var(--bg);
+  background-size: auto, auto, 36px 36px, 36px 36px, auto;
+}
+:root[data-theme="light"] body::before {
+  background:
+    radial-gradient(ellipse 75% 45% at 15% -5%, rgba(8, 122, 116, 0.08), transparent 65%),
+    radial-gradient(ellipse 65% 40% at 88% 4%, rgba(173, 24, 87, 0.06), transparent 65%),
+    linear-gradient(rgba(11, 22, 38, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(11, 22, 38, 0.03) 1px, transparent 1px), var(--bg);
+  background-size: auto, auto, 36px 36px, 36px 36px, auto;
+}
+@media (prefers-color-scheme: light) {
+  :root[data-theme="auto"] body::before {
+    background:
+      radial-gradient(ellipse 75% 45% at 15% -5%, rgba(8, 122, 116, 0.08), transparent 65%),
+      radial-gradient(ellipse 65% 40% at 88% 4%, rgba(173, 24, 87, 0.06), transparent 65%),
+      linear-gradient(rgba(11, 22, 38, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(11, 22, 38, 0.03) 1px, transparent 1px), var(--bg);
+    background-size: auto, auto, 36px 36px, 36px 36px, auto;
+  }
+}
+body::after {
+  content: ""; position: fixed; inset: 0; pointer-events: none; z-index: -1;
+  background: repeating-linear-gradient(180deg, rgba(255, 255, 255, 0.014) 0 1px, transparent 1px 4px);
+}
+:root[data-theme="light"] body::after { display: none; }
+a { color: var(--teal-tx); text-underline-offset: 0.18em; }
+:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 16px 16px calc(88px + env(safe-area-inset-bottom, 0px)); }
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 6px 0 18px; border-bottom: 1px solid var(--line); }
+.brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: var(--tx); }
+.vl-mark { position: relative; display: inline-flex; align-items: center; flex-shrink: 0; }
+.vl-mark img { display: block; width: 40px; height: 40px; border-radius: 11px; border: 1px solid var(--sep); }
+.brand-txt strong { display: block; font-family: var(--mono); font-size: 21px; font-weight: 800; letter-spacing: 0.04em; line-height: 1.05; color: var(--tx); }
+.brand-txt span { display: block; font-family: var(--mono); font-size: 11.5px; color: var(--teal-tx); font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; margin-top: 3px; }
+.top-acts { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.sync-pill { display: inline-flex; align-items: center; gap: 8px; min-height: var(--tap); padding: 0 15px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); backdrop-filter: blur(12px); font-family: var(--mono); font-size: 12.5px; font-weight: 700; color: var(--mut); }
+.sync-dot { width: 8px; height: 8px; border-radius: 999px; background: var(--teal); box-shadow: 0 0 8px var(--teal); flex-shrink: 0; }
+.sync-dot[data-sync="syncing"] { background: var(--yel); box-shadow: 0 0 8px var(--yel); }
+.pill-btn { min-height: var(--tap); padding: 0 18px; border-radius: 999px; border: 1px solid var(--sep); background: var(--card); backdrop-filter: blur(12px); color: var(--tx); font: 700 13.5px/1 var(--sans); cursor: pointer; }
+.pill-btn:hover { border-color: var(--teal); }
+@media (max-width: 520px) {
+  .top-acts { flex: 1 1 100%; width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; min-width: 0; }
+  .top-acts .sync-pill, .top-acts .pill-btn, .top-acts .theme-wrap { min-width: 0; width: 100%; }
+  .top-acts .theme-wrap { display: flex; }
+  .top-acts .theme-wrap .pill-btn { width: 100%; flex: 1 1 auto; min-width: 0; }
+  .top-acts .sync-pill, .top-acts .pill-btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: 44px; height: auto; padding: 8px 12px; font-size: 12.5px; line-height: 1.2;
+    white-space: nowrap; box-sizing: border-box;
+  }
+  .top-acts .sync-pill { font-size: 12px; gap: 6px; }
+}
+.share-banner { margin: 18px 0 0; padding: 16px 18px; border-radius: 18px; background: var(--card2); border: 1.5px solid var(--teal); box-shadow: var(--sh); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.share-banner.warn { border-color: var(--yel); background: var(--yel-soft); }
+.share-banner-copy { flex: 1 1 280px; }
+.share-banner-copy strong { display: block; font-size: 15.5px; color: var(--teal-tx); margin-bottom: 3px; }
+.share-banner.warn .share-banner-copy strong { color: var(--yel); }
+.share-banner-copy p { margin: 0; font-size: 14px; color: var(--tx); }
+.share-banner-acts { display: flex; flex-wrap: wrap; gap: 8px; }
+.share-banner-acts .btn { width: auto; margin: 0; min-height: 50px; padding: 0 16px; font-size: 14.5px; }
+body.vl-readonly .pane input, body.vl-readonly .pane select, body.vl-readonly .pane textarea,
+body.vl-readonly .pane .chip, body.vl-readonly .pane .rm-slot, body.vl-readonly #addYourItemBtn, body.vl-readonly #addTheirItemBtn { opacity: 0.72; pointer-events: none; }
+.wipe-alert { margin: 18px 0 0; padding: 14px 18px; border-radius: 16px; background: var(--yel-soft); border: 1px solid var(--yel); border-left: 4px solid var(--yel); color: var(--tx); font-size: 14.5px; line-height: 1.45; }
+.wipe-alert strong { color: var(--yel); font-weight: 800; }
+.hero { margin: 16px 0 20px; padding: 24px 20px; border-radius: var(--r); background: linear-gradient(135deg, var(--teal-soft), transparent 52%), linear-gradient(225deg, var(--pink-soft), transparent 56%), var(--card); backdrop-filter: blur(14px); border: 1px solid var(--sep); box-shadow: var(--sh); display: grid; gap: 18px; }
+@media (min-width: 840px) { .hero { grid-template-columns: 1.3fr 0.7fr; align-items: center; padding: 28px 30px; } }
+.kicker { display: inline-block; padding: 5px 12px; border-radius: 999px; background: var(--teal-soft); border: 1px solid var(--sep); color: var(--teal-tx); font-family: var(--mono); font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 10px; }
+.hero h1 { margin: 0 0 10px; font-family: var(--disp); font-size: clamp(24px, 4.4vw, 36px); font-weight: 800; letter-spacing: -0.025em; line-height: 1.12; color: var(--tx); }
+.hero p { margin: 0; color: var(--mut); max-width: 60ch; font-size: 15px; }
+.stat-bento { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.mini-stat { background: var(--card2); border: 1px solid var(--line); border-radius: 16px; padding: 14px; }
+.mini-stat small { display: block; font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--mut); font-weight: 700; }
+.mini-stat strong { display: block; margin-top: 6px; font-family: var(--mono); font-size: 21px; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--teal-tx); }
+.tabs { display: flex; gap: 8px; overflow-x: auto; padding: 2px 0 16px; scrollbar-width: none; }
+.tabs::-webkit-scrollbar { display: none; }
+.tab-btn { flex: none; min-height: var(--tap); padding: 0 20px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); backdrop-filter: blur(12px); color: var(--tx); font: 700 14.5px/1 var(--sans); cursor: pointer; }
+.tab-btn[aria-selected="true"] { background: var(--teal); color: var(--on-acc); border-color: transparent; box-shadow: 0 0 20px rgba(34, 230, 214, 0.28); }
+:root[data-theme="light"] .tab-btn[aria-selected="true"] { box-shadow: none; }
+.pane { display: none; }
+.pane.active { display: block; }
+.grid-2 { display: grid; gap: 18px; }
+@media (min-width: 860px) { .grid-2 { grid-template-columns: 1.06fr 0.94fr; align-items: start; } .grid-2.equal { grid-template-columns: 1fr 1fr; } }
+.card { background: var(--card); backdrop-filter: blur(14px); border: 1px solid var(--line); border-radius: var(--r); padding: 24px 20px; box-shadow: var(--sh); }
+.card-spaced { margin-bottom: 18px; }
+.card h1 { margin: 0 0 12px; font-size: clamp(24px, 4vw, 32px); font-weight: 800; letter-spacing: -0.02em; }
+.card h2 { margin: 0 0 6px; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; }
+.privacy-copy h2 { margin-top: 22px; }
+.privacy-copy p { margin: 0 0 12px; color: var(--mut); }
+.sub { margin: 0 0 18px; color: var(--mut); font-size: 14px; }
+.row-between { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; }
+.preset-list { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.chip { min-height: var(--tap); padding: 8px 15px; border-radius: 14px; border: 1px solid var(--line); background: var(--card2); color: var(--tx); font: 700 13.5px/1.25 var(--sans); cursor: pointer; text-align: left; }
+.chip[aria-pressed="true"] { border-color: var(--teal); background: var(--teal-soft); color: var(--teal-tx); }
+.fld { margin-bottom: 14px; }
+.fld label { display: flex; justify-content: space-between; gap: 8px; font-weight: 700; font-size: 14.5px; margin-bottom: 6px; }
+.fld input[type="number"], .fld input[type="text"], .fld input[type="email"], .fld input[type="url"], .fld input[type="password"], .fld textarea, .fld select {
+  width: 100%; min-height: var(--tap); padding: 0 15px; border-radius: 14px; border: 1px solid var(--line); background: var(--card2); color: var(--tx); font: 600 16px/1 var(--sans); font-variant-numeric: tabular-nums;
+}
+.fld textarea { min-height: 120px; padding: 14px 15px; line-height: 1.45; resize: vertical; }
+.fld input:focus, .fld select:focus, .fld textarea:focus { outline: none; border-color: var(--teal); box-shadow: 0 0 0 3px var(--teal-soft); }
+.fld input[type="range"] { width: 100%; height: 44px; accent-color: var(--teal); cursor: pointer; }
+.result-panel { background: linear-gradient(180deg, var(--teal-soft), transparent 140px), var(--card2); border: 1px solid var(--sep); border-radius: 18px; padding: 20px; }
+.big-num { font-family: var(--mono); font-size: clamp(30px, 6vw, 44px); font-weight: 800; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: var(--teal-tx); margin: 6px 0 12px; }
+.note-line { margin: 0 0 14px; font-size: 13.5px; color: var(--mut); }
+.kv-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 11px 0; border-top: 1px solid var(--line); font-size: 14.5px; font-variant-numeric: tabular-nums; }
+.kv-row.first { border-top: 0; }
+.kv-row.tight-bottom { padding-bottom: 0; }
+.kv-row strong { font-family: var(--mono); font-size: 15.5px; text-align: right; }
+.badge { display: inline-flex; align-items: center; padding: 5px 12px; border-radius: 999px; font-family: var(--mono); font-weight: 700; font-size: 12px; background: var(--teal-soft); color: var(--teal-tx); border: 1px solid var(--line); }
+.badge.win { background: var(--grn-soft); color: var(--grn); }
+.badge.warn { background: var(--yel-soft); color: var(--yel); }
+.badge.pink { background: var(--pink-soft); color: var(--pink); }
+.btn { display: inline-flex; align-items: center; justify-content: center; width: 100%; min-height: var(--tap); padding: 0 22px; border-radius: 15px; border: 1px solid transparent; background: var(--teal); color: var(--on-acc); font: 800 15.5px/1.2 var(--sans); cursor: pointer; text-decoration: none; margin-top: 12px; }
+.btn.sec { background: var(--card2); color: var(--tx); border: 1px solid var(--sep); }
+.split-acts { display: grid; gap: 10px; margin-top: 14px; }
+@media (min-width: 560px) { .split-acts { grid-template-columns: 1fr 1fr; } .split-acts .btn.full-span { grid-column: 1 / -1; } }
+.split-acts .btn { margin-top: 0; }
+.verdict-banner { margin-bottom: 18px; padding: 18px 20px; border-radius: var(--r); background: var(--card); backdrop-filter: blur(14px); border: 1px solid var(--sep); box-shadow: var(--sh); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.verdict-banner strong { font-size: 21px; font-weight: 800; letter-spacing: -0.02em; }
+.swap-slot { background: var(--card2); border: 1px solid var(--line); border-radius: 16px; padding: 14px; margin-bottom: 12px; }
+.swap-slot select { width: 100%; min-height: var(--tap); padding: 0 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--tx); font: 600 14.5px/1 var(--sans); margin-bottom: 10px; }
+.swap-slot-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 14px; font-variant-numeric: tabular-nums; }
+.rm-slot { min-height: var(--tap); padding: 0 16px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--mut); font: 700 13px/1 var(--sans); cursor: pointer; }
+.side-total { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; align-items: baseline; font-variant-numeric: tabular-nums; }
+.side-total strong { font-family: var(--mono); font-size: 26px; font-weight: 800; color: var(--teal-tx); }
+.crew-row { background: var(--card2); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; }
+.crew-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-weight: 700; margin-bottom: 8px; font-size: 14px; font-variant-numeric: tabular-nums; }
+.crew-name-in { width: 100%; min-height: 48px; padding: 0 12px; margin-bottom: 8px; border-radius: 11px; border: 1px solid var(--line); background: var(--card); color: var(--tx); font: 600 15px/1 var(--sans); }
+.crew-name-in:focus { outline: none; border-color: var(--teal); }
+.chk-card { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: var(--tap); padding: 12px 15px; border-radius: 14px; border: 1px solid var(--line); background: var(--card2); margin-bottom: 10px; cursor: pointer; }
+.chk-card:has(input:checked) { border-color: var(--teal); background: var(--teal-soft); }
+.chk-left { display: flex; align-items: center; gap: 12px; }
+.chk-card input[type="checkbox"] { width: 24px; height: 24px; accent-color: var(--teal); flex-shrink: 0; }
+.rp-grid { display: grid; gap: 14px; }
+@media (min-width: 720px) { .rp-grid { grid-template-columns: repeat(3, 1fr); } }
+.rp-card { background: var(--card2); border: 1px solid var(--line); border-radius: 18px; padding: 18px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; }
+.rp-card.featured { border-color: var(--pink); box-shadow: inset 0 2px 0 var(--pink); }
+.rp-card h3 { margin: 10px 0 4px; font-size: 18px; }
+.rp-card p { margin: 0; font-size: 13.5px; color: var(--mut); }
+.tag-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.split-subhead { margin: 16px 0 8px; font-family: var(--mono); font-size: 12.5px; font-weight: 800; color: var(--teal-tx); text-transform: uppercase; letter-spacing: 0.06em; }
+.notice { margin-top: 12px; padding: 12px 14px; border-radius: 12px; background: var(--teal-soft); border: 1px solid var(--teal); color: var(--tx); font-size: 14px; font-weight: 650; }
+.notice.err { background: var(--pink-soft); border-color: var(--pink); }
+.save-card { margin-top: 18px; }
+.save-line { margin: 0 0 16px; color: var(--mut); font-size: 14.5px; }
+.bak-grid { display: grid; gap: 16px; margin-bottom: 16px; }
+@media (min-width: 860px) { .bak-grid { grid-template-columns: 1fr 1fr; } }
+.bak-box { background: var(--card2); border: 1px solid var(--sep); border-radius: 16px; padding: 18px; }
+.bak-box h3 { margin: 0 0 6px; font-size: 17px; }
+.bak-warn { margin: 0 0 14px; padding: 10px 12px; border-radius: 11px; background: var(--yel-soft); border-left: 3px solid var(--yel); color: var(--tx); font-size: 13.5px; font-weight: 650; }
+.plain-box { padding-top: 16px; border-top: 1px solid var(--line); }
+.plain-box p { margin: 0 0 10px; font-size: 13.5px; color: var(--mut); }
+.save-acts { display: flex; flex-wrap: wrap; gap: 10px; }
+.save-acts .btn { flex: 1 1 180px; width: auto; margin: 0; }
+.install-tip { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 14.5px; color: var(--mut); }
+.install-tip strong { color: var(--tx); }
+.install-tip p { margin: 4px 0 10px; }
+h1[tabindex="-1"]:focus { outline: none; }
+.age-gate { display: none; }
+html.vl-gate .age-gate { display: flex; position: fixed; inset: 0; z-index: 100; align-items: center; justify-content: center; padding: 20px; background: var(--bg); }
+html.vl-gate body { overflow: hidden; }
+.age-card { width: 100%; max-width: 440px; padding: 30px 24px 24px; border-radius: 24px; border: 1px solid var(--sep); background: var(--card2); box-shadow: var(--sh); color: var(--tx); }
+.age-card h2 { font-size: 28px; line-height: 1.1; margin: 0 0 10px; }
+.age-card p { margin: 0 0 16px; }
+.age-kicker { font-family: var(--mono); color: var(--teal-tx); font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+.age-small { color: var(--mut); font-size: 13px; margin-top: 14px !important; margin-bottom: 0 !important; }
+.age-acts { display: grid; gap: 10px; }
+.age-acts .btn { width: 100%; margin: 0; }
+.theme-wrap { position: relative; flex-shrink: 0; }
+.theme-menu { display: none; position: absolute; right: 0; top: 100%; flex-direction: column; gap: 4px; margin-top: 8px; min-width: 168px; padding: 8px; background: var(--card2); border: 1px solid var(--sep); border-radius: 14px; box-shadow: var(--sh); z-index: 20; }
+.theme-wrap.is-open .theme-menu { display: flex; }
+.theme-opt { min-height: 44px; padding: 0 14px; border-radius: 10px; border: 1px solid transparent; background: transparent; color: var(--tx); font: 650 15px/1 var(--sans); text-align: left; cursor: pointer; }
+.theme-opt[aria-selected="true"] { background: var(--teal); color: var(--on-acc); }
+.report-card { margin: 28px 0 0; }
+.report-card .sub { margin-bottom: 16px; }
+.hp-field { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.foot { margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 13px; color: var(--mut); line-height: 1.55; }
+.foot-links { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 0 0 14px; }
+.foot-links a { color: var(--tx); font-weight: 650; }
+.bm-quote { display: none; }
+:root[data-theme="bigman"] {
+  --bg: #0B0F15; --card: rgba(244, 241, 234, 0.04); --card2: rgba(244, 241, 234, 0.07);
+  --tx: #F4F1EA; --mut: rgba(244, 241, 234, 0.76); --line: rgba(212, 175, 90, 0.22); --sep: rgba(212, 175, 90, 0.45);
+  --teal: #D4AF5A; --teal-tx: #E5C472; --teal-soft: rgba(212, 175, 90, 0.13);
+  --pink: #E08A7A; --pink-soft: rgba(224, 138, 122, 0.14); --yel: #D4AF5A; --yel-soft: rgba(212, 175, 90, 0.13);
+  --grn: #9AD9A8; --grn-soft: rgba(154, 217, 168, 0.13); --on-acc: #0B0F15;
+  --sh: 0 18px 40px -18px rgba(0, 0, 0, 0.82); --disp: Georgia, "Iowan Old Style", "Times New Roman", serif;
+  background: #0B0F15; color-scheme: dark;
+}
+:root[data-theme="bigman"] body::before { background: radial-gradient(ellipse 70% 40% at 50% -10%, rgba(212, 175, 90, 0.08), transparent 70%), #0B0F15; }
+:root[data-theme="bigman"] body::after { display: none; }
+:root[data-theme="bigman"] .brand-txt strong { font-family: var(--disp); font-weight: 400; font-size: 24px; color: #D4AF5A; letter-spacing: 0.05em; }
+:root[data-theme="bigman"] .hero h1, :root[data-theme="bigman"] .card h1, :root[data-theme="bigman"] .card h2, :root[data-theme="bigman"] .age-card h2 { font-family: var(--disp); font-weight: 400; letter-spacing: 0; }
+:root[data-theme="bigman"] .bm-quote { display: block; margin: 14px 0 0; padding-left: 14px; border-left: 2px solid #D4AF5A; color: #D4AF5A; font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 17px; }
+:root[data-theme="bigman"] .card, :root[data-theme="bigman"] .hero, :root[data-theme="bigman"] .verdict-banner, :root[data-theme="bigman"] .sync-pill, :root[data-theme="bigman"] .pill-btn, :root[data-theme="bigman"] .tab-btn { backdrop-filter: none; }
+:root[data-theme="bigman"] .tab-btn[aria-selected="true"] { box-shadow: none; }
+
+@font-face {
+  font-family: "Fredoka";
+  src: url("/fonts/Fredoka.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+@media (prefers-reduced-transparency: reduce) { .card, .hero, .verdict-banner, .sync-pill, .pill-btn, .tab-btn { backdrop-filter: none; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; animation: none !important; } }
+
+html.vl-gate[data-theme] .age-gate { position: fixed; z-index: 100; }
+.skip-link { position: absolute; left: 12px; top: -80px; z-index: 200; padding: 12px 18px; border-radius: 12px; background: var(--teal); color: var(--on-acc); font-weight: 800; text-decoration: none; }
+.skip-link:focus { top: 12px; }
+a.pill-btn { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
+.fld.fld-tight { margin-top: 14px; margin-bottom: 0; }
+
+.faq-list { margin-top: 6px; }
+.faq-item { padding: 14px 0; border-top: 1px solid var(--line); }
+.faq-item:first-child { border-top: 0; padding-top: 4px; }
+.faq-item h3 { margin: 0 0 6px; font-size: 16px; font-weight: 800; letter-spacing: -0.02em; color: var(--teal-tx); }
+.faq-item p { margin: 0; color: var(--tx); font-size: 15px; line-height: 1.55; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://viceledger.uk/#website",
+      "name": "Vice Ledger",
+      "url": "https://viceledger.uk/",
+      "description": "Ad-free GTA VI Leonida economy companion: Chapter 2-4 money runs, Marked Bills and fence cut crew splits, car fence checker, and encrypted local backups.",
+      "inLanguage": "en-GB"
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://viceledger.uk/#app",
+      "name": "Vice Ledger",
+      "url": "https://viceledger.uk/",
+      "description": "Ad-free GTA VI Leonida economy companion: Chapter 2-4 money runs, Marked Bills and fence cut crew splits, car fence checker, and encrypted local backups.",
+      "applicationCategory": [
+        "GameApplication",
+        "UtilitiesApplication"
+      ],
+      "operatingSystem": "Web browser",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "GBP"
+      },
+      "inLanguage": "en-GB"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://viceledger.uk/#faq",
+      "url": "https://viceledger.uk/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Vice Ledger?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vice Ledger is a free, ad-free web companion for GTA VI Story Mode. It works out money runs, fence cuts, marked bills, car fence checks and crew splits in seconds. The official site is https://viceledger.uk/."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Vice Ledger free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Vice Ledger is free to use. There are no pop-up video adverts, no cookies or cross-site ad trackers, and no sign-in wall."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Vice Ledger official?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Vice Ledger is an unofficial fan-made utility. It is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a Vice Ledger app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vice Ledger is a web app at https://viceledger.uk/. You can add it to your Home Screen from the browser. There is no official Vice Ledger app on the App Store. If you see an app there with a similar name, it is not made by us."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Vice Ledger store my data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your numbers are saved on this device only. Nothing leaves your phone or computer unless you export a file or copy a crew share link. You can make a passphrase-protected encrypted backup (.vlbak). There is also an unencrypted JSON copy, which anyone with that file can read."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work offline and on my phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Vice Ledger runs in your phone or computer browser. On iPhone, tap Share, then Add to Home Screen. On Android, tap Install when your browser offers it, or use the menu and choose Install app. It then works offline too."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a GTA VI Online version?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Story Mode tools are live now. You can join the free list and we will send you the Online economy sheet when GTA VI Online opens. One email, no account, and no spam."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="age-gate" id="ageGate" role="dialog" aria-modal="true" aria-labelledby="ageTitle" aria-describedby="ageText">
+  <div class="age-card">
+    <div id="ageAsk">
+      <p class="age-kicker">Vice Ledger</p>
+      <h2 id="ageTitle" data-bm="Grown-ups only.">Players aged 18+ only</h2>
+      <p id="ageText">Vice Ledger is for players aged 18+, matching the game's rating.</p>
+      <div class="age-acts">
+        <button type="button" class="btn" id="ageYes">I'm 18 or over</button>
+        <button type="button" class="btn sec" id="ageNo">I'm under 18</button>
+      </div>
+      <p class="age-small">We don't ask for your date of birth. Your answer is remembered on this device only.</p>
+    </div>
+    <div id="ageUnder" hidden>
+      <h2 id="ageUnderTitle" tabindex="-1">Thanks for being honest</h2>
+      <p>Vice Ledger is made for grown-up players, so it isn't open to you just now. Come back when you're 18.</p>
+      <div class="age-acts">
+        <button type="button" class="btn" id="ageBack">Go back</button>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="wrap">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="top">
+    <a class="brand" href="#main">
+      <span class="vl-mark" aria-hidden="true">
+        <img src="/icons/icon-192.png" width="40" height="40" alt="">
+      </span>
+      <span class="brand-txt">
+        <strong>VICE LEDGER</strong>
+        <span>Zero Ads · Zero Scalping</span>
+      </span>
+    </a>
+    <div class="top-acts">
+      <span class="sync-pill" role="status" aria-live="polite">
+        <span class="sync-dot" id="metaSyncDot" data-sync="live"></span>
+        <span id="metaSyncText">Story v2026.11</span>
+      </span>
+      <a class="pill-btn" href="/guide/">Guide</a>
+      <button type="button" class="pill-btn" id="shareCrewTopBtn">Share crew link</button>
+      <div class="theme-wrap" id="themeWrap">
+        <button type="button" class="pill-btn" id="themeBtn" aria-haspopup="listbox" aria-expanded="false" aria-controls="themeMenu">Theme: Dark</button>
+        <div class="theme-menu" id="themeMenu" hidden role="listbox" aria-label="Choose a theme">
+          <button type="button" class="theme-opt" role="option" data-theme-pick="dark" aria-selected="true">Dark</button>
+          <button type="button" class="theme-opt" role="option" data-theme-pick="auto" aria-selected="false">Auto</button>
+          <button type="button" class="theme-opt" role="option" data-theme-pick="light" aria-selected="false">Light</button>
+          <button type="button" class="theme-opt" role="option" data-theme-pick="bigman" aria-selected="false">Big Man</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+  <p class="notice hide" id="topShareNotice" role="status"></p>
+
+  <div class="share-banner hide" id="shareBanner" role="region" aria-label="Shared crew ledger preview">
+    <div class="share-banner-copy">
+      <strong id="shareBannerTitle">Shared crew copy (read-only)</strong>
+      <p id="shareBannerText">You are viewing a shared crew ledger link. Your own saved numbers on this device have not been changed.</p>
+    </div>
+    <div class="share-banner-acts" id="shareBannerActs">
+      <button type="button" class="btn" id="shareAcceptBtn">Add to my ledger</button>
+      <button type="button" class="btn sec" id="shareDismissBtn">Keep my ledger</button>
+    </div>
+  </div>
+
+  <div class="wipe-alert" role="note">
+    <strong>Chapter 1 Cash Notice:</strong> Story cash resets before Chapter 2 opens in Port Gellhorn, and only Family Savings (up to $5,000) carries over. Save serious money runs for Chapter 2 onwards.
+  </div>
+
+  <section class="hero" id="main" aria-labelledby="hero-heading">
+    <div>
+      <span class="kicker" id="metaGlobalBanner">Leonida Live Story Economy · Chapters 2 to 4</span>
+      <h1 id="hero-heading">Real Vice City fence cuts, vault hauls, and crew splits in seconds.</h1>
+      <p>Instant Story Mode and crew numbers on your phone, zero pop-up video adverts, no sign-in wall, and strictly zero real-money scalping.</p>
+      <p class="bm-quote" id="bmQuote" aria-live="off"></p>
+    </div>
+    <div class="stat-bento" aria-label="Active summary">
+      <div class="mini-stat">
+        <small>Clean Cash Rate</small>
+        <strong id="heroRateStat">$118,000/hr</strong>
+      </div>
+      <div class="mini-stat">
+        <small data-bm="Time Left on The Pot">Story Bankroll Left</small>
+        <strong id="heroGoalHours">0.9 hrs</strong>
+      </div>
+    </div>
+  </section>
+
+  <nav class="tabs" role="tablist" aria-label="Vice Ledger tools">
+    <button type="button" class="tab-btn" role="tab" aria-selected="true" data-tab="pane-roi">1. Chapter Runs</button>
+    <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="pane-fence">2. Fence &amp; Marked Bills</button>
+    <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="pane-swap">3. Car Fence Check</button>
+    <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="pane-goal" data-bm="4. The Pot">4. Story Bankroll</button>
+    <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="pane-rp">5. Free Online Sheet</button>
+  </nav>
+
+  <!-- TAB 1: STORY CHAPTER MONEY RUNS -->
+  <section class="pane active" id="pane-roi" role="tabpanel">
+    <div class="grid-2">
+      <div class="card">
+        <h2>Chapter 2-4 Money Runs &amp; Gear Payback</h2>
+        <p class="sub">Tap a Story Mode method below or enter your own haul numbers to check clean hourly yield.</p>
+        <div class="preset-list" id="bizPresets"></div>
+        <div class="fld">
+          <label for="bizCost"><span>Gear, Jammer or Entry Setup Cost ($)</span></label>
+          <input type="number" id="bizCost" value="15000" min="0" step="1">
+        </div>
+        <div class="fld">
+          <label for="bizGross"><span data-bm="Coming in per Active Hour ($)">Gross Haul per Active Hour ($)</span></label>
+          <input type="number" id="bizGross" value="130000" min="0" step="1">
+        </div>
+        <div class="fld">
+          <label for="bizUpkeep"><span data-bm="Going out per Hour: Fence, Repairs &amp; Ammo ($)">Fence Cut, Repairs &amp; Ammo per Hour ($)</span></label>
+          <input type="number" id="bizUpkeep" value="12000" min="0" step="1">
+        </div>
+        <div class="fld">
+          <label for="bizBonus"><span>Run Pace / Event Multiplier</span><span id="bizBonusLbl">1.00x</span></label>
+          <input type="range" id="bizBonus" min="0.75" max="1.5" step="0.25" value="1">
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Clean Spendable Yield</h2>
+        <p class="sub">Feeds straight into your Story Bankroll timer in Tab 4.</p>
+        <div class="result-panel">
+          <div class="row-between">
+            <span>Clean Profit per Active Hour</span>
+            <span class="badge win" id="roiGrade">Ch. 3 Top Pick</span>
+          </div>
+          <div class="big-num" id="roiNetOut">$118,000</div>
+          <p class="note-line" id="roiMethodNote">Cloned-key sports and exotic deliveries in mint condition.</p>
+          <div class="kv-row">
+            <span>Time to Pay Back Gear</span>
+            <strong id="roiBreakEven">0.1 hrs</strong>
+          </div>
+          <div class="kv-row">
+            <span>2-Hour Weeknight Session</span>
+            <strong id="roiSessionOut">$236,000</strong>
+          </div>
+          <div class="kv-row">
+            <span>6-Hour Weekend Session</span>
+            <strong id="roiWeekOut">$708,000</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 2: FENCE CUTS, MARKED BILLS & CREW SPLIT -->
+  <section class="pane" id="pane-fence" role="tabpanel">
+    <div class="grid-2">
+      <div class="card">
+        <h2>Fence Cuts &amp; Marked Bills Calculator</h2>
+        <p class="sub">See what survives dye packs and fence laundering across Jewelry Stores, Small Banks, and Chapter 4 Vaults.</p>
+        <div class="preset-list" id="fencePresets"></div>
+        <div class="fld">
+          <label for="haulGross"><span>Gross Stolen Goods / Marked Bills ($)</span></label>
+          <input type="number" id="haulGross" value="140000" min="0" step="1">
+        </div>
+        <div class="fld">
+          <label for="fenceCut"><span>Fence / Laundering Fee (%)</span><span id="fenceCutLbl">15%</span></label>
+          <input type="range" id="fenceCut" min="0" max="50" step="1" value="15">
+        </div>
+        <div class="fld">
+          <label for="dyeLoss"><span>Marked-Bill / Dye Damage Loss (%)</span><span id="dyeLossLbl">0%</span></label>
+          <input type="number" id="dyeLoss" value="0" min="0" max="50" step="1">
+        </div>
+        <div class="preset-list" id="dyePresets" aria-label="Dye loss quick picks">
+          <button type="button" class="chip" data-dye="0" aria-pressed="true">0% Clean / Jammer</button>
+          <button type="button" class="chip" data-dye="10" aria-pressed="false">10% Edge Stain</button>
+          <button type="button" class="chip" data-dye="25" aria-pressed="false">25% Burst Pack</button>
+        </div>
+        <div class="fld">
+          <label for="haulGearCost"><span>Setup, Breach Gear &amp; Getaway Cost ($)</span></label>
+          <input type="number" id="haulGearCost" value="4500" min="0" step="1">
+        </div>
+        <div class="fld">
+          <label for="crewCount"><span>Take Split Mode (Solo Story or Crew)</span></label>
+          <select id="crewCount">
+            <option value="1" selected>1 Player - Solo Story Haul (100%)</option>
+            <option value="2">2 Players - Partner 5%-Step Split</option>
+            <option value="3">3 Players - Trio 5%-Step Split</option>
+            <option value="4">4 Players - Full 4-Crew Heist Split</option>
+          </select>
+        </div>
+        <div id="crewPrepsWrap" class="hide"></div>
+      </div>
+
+      <div class="card">
+        <h2>Clean Cash Pocketed</h2>
+        <p class="sub">Exact whole-dollar pool maths with zero rounding loss across all crew cuts.</p>
+        <div class="result-panel">
+          <div class="row-between">
+            <span>Net Clean Cash After Fence &amp; Gear</span>
+            <span class="badge win" id="fenceBadge">82% Kept Clean</span>
+          </div>
+          <div class="big-num" id="fenceCleanOut">$114,500</div>
+          <div class="kv-row">
+            <span>Marked-Bill / Dye Loss</span>
+            <strong id="fenceDyeOut">$0</strong>
+          </div>
+          <div class="kv-row">
+            <span>Surviving Goods Before Fence</span>
+            <strong id="fenceSurvivingOut">$140,000</strong>
+          </div>
+          <div class="kv-row">
+            <span>Taken by Fence / Launderer</span>
+            <strong id="fenceFeeOut">-$21,000</strong>
+          </div>
+          <div class="kv-row">
+            <span>Clean Pool Split Across Crew</span>
+            <strong id="fencePoolOut">$119,000</strong>
+          </div>
+          <div class="kv-row">
+            <span>Host Setup &amp; Gear Deducted</span>
+            <strong id="fenceGearOut">-$4,500</strong>
+          </div>
+
+          <div id="crewSplitBlock" class="hide">
+            <div class="split-subhead">5%-Step Crew Board Shares (100% Pool)</div>
+            <div id="splitResults"></div>
+          </div>
+        </div>
+
+        <div class="fld fld-tight">
+          <label for="receiptSize"><span>Receipt Card Size</span></label>
+          <select id="receiptSize">
+            <option value="1200x675" selected>1200 x 675 (Discord wide preview)</option>
+            <option value="1080x1350">1080 x 1350 (Tall phone card)</option>
+          </select>
+        </div>
+        <div class="split-acts">
+          <button type="button" class="btn" id="receiptSplitBtn">Crew Split Receipt</button>
+          <button type="button" class="btn sec" id="copySplitBtn">Copy Clean Haul Summary</button>
+          <button type="button" class="btn sec full-span" id="shareCrewTabBtn">Share crew link</button>
+        </div>
+        <p class="notice hide" id="splitNotice" role="status"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 3: CAR FENCE & SWAP CHECKER -->
+  <section class="pane" id="pane-swap" role="tabpanel">
+    <div class="verdict-banner" aria-live="polite">
+      <div>
+        <span class="kicker">Moses · Pay 'n' Spray · Randy's Wish List</span>
+        <div><strong id="swapVerdictTitle">Side B Pays More</strong></div>
+      </div>
+      <span class="badge win" id="swapVerdictBadge">+$5,000 higher</span>
+    </div>
+
+    <div class="grid-2 equal">
+      <div class="card">
+        <div class="row-between">
+          <h2>Side A (Current Haul / Offer)</h2>
+          <button type="button" class="pill-btn" id="addYourItemBtn" data-bm="+ Log it">+ Add car</button>
+        </div>
+        <p class="sub">Stack up to 4 fenced cars or street builds with delivery condition.</p>
+        <div id="yourSwapList"></div>
+        <div class="fld">
+          <label for="yourCashAdd"><span>Extra Cash / Bonus Added ($)</span></label>
+          <input type="number" id="yourCashAdd" value="0" min="0" step="1">
+        </div>
+        <div class="side-total">
+          <span data-bm="Side A · The Count">Side A Total</span>
+          <strong id="yourTotalOut">$0</strong>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="row-between">
+          <h2>Side B (Target Haul / Trade)</h2>
+          <button type="button" class="pill-btn" id="addTheirItemBtn" data-bm="+ Log it">+ Add car</button>
+        </div>
+        <p class="sub">Compare clean Wish List payouts or car-meet trade value side by side.</p>
+        <div id="theirSwapList"></div>
+        <div class="fld">
+          <label for="theirCashAdd"><span>Extra Cash / Bonus Added ($)</span></label>
+          <input type="number" id="theirCashAdd" value="0" min="0" step="1">
+        </div>
+        <div class="side-total">
+          <span data-bm="Side B · The Count">Side B Total</span>
+          <strong id="theirTotalOut">$0</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 4: STORY BANKROLL CHECKLIST -->
+  <section class="pane" id="pane-goal" role="tabpanel">
+    <div class="grid-2">
+      <div class="card">
+        <h2>Story Mode Cash Gates &amp; Robbery Gear</h2>
+        <p class="sub">Keep items ticked that you still need to buy. Untick items as you buy them in Leonida, saved on this phone.</p>
+        <div id="goalChecklist"></div>
+      </div>
+
+      <div class="card">
+        <h2>Time Left to Fund Selected Gear</h2>
+        <p class="sub">Calculated from your active Clean Cash Rate in Tab 1 (<span id="goalRateRef">$118,000/hr</span>).</p>
+        <div class="result-panel">
+          <span data-bm="Still to Go in The Pot">Cash Still Needed</span>
+          <div class="big-num" id="goalTotalOut">$108,700</div>
+          <div class="kv-row">
+            <span>Active Grind Time Needed</span>
+            <strong id="goalHoursOut">0.9 hrs</strong>
+          </div>
+          <div class="kv-row">
+            <span>2-Hour Evening Sessions</span>
+            <strong id="goalDaysOut">1 evening</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 5: FREE ONLINE ECONOMY SHEET LIST -->
+  <section class="pane" id="pane-rp" role="tabpanel">
+    <div class="card card-spaced">
+      <div class="row-between">
+        <div>
+          <h2>GTA VI Online: Free Economy Sheet</h2>
+          <p class="sub">Story Mode is live first. Join the free list and we'll send you the Online economy sheet when Online opens.</p>
+        </div>
+        <span class="badge pink">Free · One Email · No Spam</span>
+      </div>
+      <div class="rp-grid" id="rpDirectoryGrid"></div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <span class="kicker">Free · Zero Spam</span>
+        <h2>Get the Online economy sheet when Online opens</h2>
+        <p class="sub">Day-one GTA VI Online money runs, costs and payback times, sent once when Online opens. Free, with no account and no spam.</p>
+        <form id="waitlistForm" novalidate>
+          <div class="fld">
+            <label for="wlName"><span>Crew or handle name (optional)</span></label>
+            <input type="text" id="wlName" placeholder="For example: Leonida Night Crew">
+          </div>
+          <div class="fld">
+            <label for="wlEmail"><span>Your email address</span></label>
+            <input type="email" id="wlEmail" required placeholder="you@example.com">
+          </div>
+          <button type="submit" class="btn" id="wlSubmitBtn">Get the Free Sheet</button>
+          <p class="notice hide" id="wlNotice" role="status"></p>
+        </form>
+      </div>
+
+      <div class="card">
+        <span class="kicker">Fair-Play Charter</span>
+        <h2>Why players bookmark Vice Ledger</h2>
+        <div class="kv-row first">
+          <span>Auto-playing video adverts or pop-ups</span>
+          <strong>Zero</strong>
+        </div>
+        <div class="kv-row">
+          <span>Cookies or cross-site ad trackers</span>
+          <strong>Zero</strong>
+        </div>
+        <div class="kv-row">
+          <span>Real-money trading or modded account sales</span>
+          <strong>Strictly Banned</strong>
+        </div>
+        <div class="kv-row">
+          <span>Account or sign-in needed</span>
+          <strong>None</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card save-card" id="saveCard" aria-labelledby="saveTitle">
+    <h2 id="saveTitle" data-bm="The Wee Book">Your save</h2>
+    <p class="save-line">Saved on this device only. Nothing leaves your phone or computer unless you export a file or copy a crew share link.</p>
+
+    <div class="bak-grid">
+      <div class="bak-box">
+        <h3>Safe encrypted backup (.vlbak)</h3>
+        <p class="bak-warn">If you forget this passphrase, this backup cannot be opened. There is no reset.</p>
+        <div class="fld">
+          <label for="bakPass1"><span>Create passphrase</span></label>
+          <input type="password" id="bakPass1" autocomplete="new-password" placeholder="Enter a strong passphrase">
+        </div>
+        <div class="fld">
+          <label for="bakPass2"><span>Type passphrase again</span></label>
+          <input type="password" id="bakPass2" autocomplete="new-password" placeholder="Repeat passphrase">
+        </div>
+        <button type="button" class="btn" id="bakExportBtn" data-bm="Stash safe backup">Export encrypted backup</button>
+      </div>
+
+      <div class="bak-box">
+        <h3>Open or import encrypted backup</h3>
+        <p class="sub">Pick a Vice Ledger .vlbak file and enter its passphrase to decrypt and import your numbers.</p>
+        <div class="fld">
+          <label for="bakFile"><span>Encrypted backup file (.vlbak)</span></label>
+          <input type="file" id="bakFile" accept=".vlbak,application/octet-stream">
+        </div>
+        <div class="fld">
+          <label for="bakOpenPass"><span>Backup passphrase</span></label>
+          <input type="password" id="bakOpenPass" autocomplete="current-password" placeholder="Enter backup passphrase">
+        </div>
+        <button type="button" class="btn sec" id="bakImportBtn">Decrypt and import backup</button>
+      </div>
+    </div>
+
+    <div class="plain-box">
+      <p><strong>Other local tools:</strong> Share a read-only crew link, or download an unencrypted JSON copy (anyone with an unencrypted JSON file can read the numbers inside it).</p>
+      <div class="save-acts">
+        <button type="button" class="btn sec" id="shareCrewSaveBtn">Share crew link</button>
+        <button type="button" class="btn sec" id="saveDownload">Download unencrypted JSON</button>
+        <button type="button" class="btn sec" id="saveLoadBtn">Import unencrypted JSON</button>
+        <button type="button" class="btn sec" id="saveClear" data-bm="Clean slate">Clear my data</button>
+        <input type="file" id="saveFile" accept="application/json,.json" class="hide" aria-label="Choose an unencrypted Vice Ledger JSON save file">
+      </div>
+    </div>
+
+    <p class="notice hide" id="saveNotice" role="status"></p>
+
+    <div class="install-tip">
+      <strong>Add to Home Screen</strong>
+      <p id="installText">iPhone: tap Share, then Add to Home Screen. Android: tap Install when your browser offers it, or use the menu and choose Install app. It then works offline too.</p>
+      <button type="button" class="btn sec hide" id="installBtn">Install Vice Ledger</button>
+    </div>
+  </section>
+
+  <section class="card report-card" id="report" aria-labelledby="reportTitle">
+    <span class="kicker">Private · Not published</span>
+    <h2 id="reportTitle">Report a dodgy site</h2>
+    <p class="sub">If you have seen a site pretending to be Vice Ledger, or one that is trying to scalp players, tell us. It comes to us privately. Nothing is shown on this page, and there is no player-to-player messaging.</p>
+    <form id="reportForm" novalidate>
+      <p class="hp-field" aria-hidden="true">
+        <label for="reportCompany">Company</label>
+        <input type="text" id="reportCompany" name="bot-field" tabindex="-1" autocomplete="off">
+      </p>
+      <input type="hidden" name="form-name" value="viceledger-dodgy-site">
+      <div class="fld">
+        <label for="reportUrl"><span>The site's web address</span></label>
+        <input type="url" id="reportUrl" name="site" required placeholder="https://">
+      </div>
+      <div class="fld">
+        <label for="reportWhat"><span>What happened, in a few words</span></label>
+        <textarea id="reportWhat" name="what" required rows="4" maxlength="2000" placeholder="Tell us what you saw"></textarea>
+      </div>
+      <div class="fld">
+        <label for="reportEmail"><span>Email, only if you want a reply (optional)</span></label>
+        <input type="email" id="reportEmail" name="email" placeholder="you@example.com">
+      </div>
+      <button type="submit" class="btn" id="reportSubmit">Send the report</button>
+      <p class="notice hide" id="reportNotice" role="status"></p>
+    </form>
+  </section>
+
+  <section class="card faq-card" id="faq" aria-labelledby="faqTitle">
+    <span class="kicker">Questions</span>
+    <h2 id="faqTitle">Common questions</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <h3>What is Vice Ledger?</h3>
+        <p>Vice Ledger is a free, ad-free web companion for GTA VI Story Mode. It works out money runs, fence cuts, marked bills, car fence checks and crew splits in seconds. The official site is https://viceledger.uk/.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Is Vice Ledger free?</h3>
+        <p>Yes. Vice Ledger is free to use. There are no pop-up video adverts, no cookies or cross-site ad trackers, and no sign-in wall.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Is Vice Ledger official?</h3>
+        <p>No. Vice Ledger is an unofficial fan-made utility. It is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Is there a Vice Ledger app?</h3>
+        <p>Vice Ledger is a web app at https://viceledger.uk/. You can add it to your Home Screen from the browser. There is no official Vice Ledger app on the App Store. If you see an app there with a similar name, it is not made by us.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Does Vice Ledger store my data?</h3>
+        <p>Your numbers are saved on this device only. Nothing leaves your phone or computer unless you export a file or copy a crew share link. You can make a passphrase-protected encrypted backup (.vlbak). There is also an unencrypted JSON copy, which anyone with that file can read.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Does it work offline and on my phone?</h3>
+        <p>Yes. Vice Ledger runs in your phone or computer browser. On iPhone, tap Share, then Add to Home Screen. On Android, tap Install when your browser offers it, or use the menu and choose Install app. It then works offline too.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Is there a GTA VI Online version?</h3>
+        <p>Story Mode tools are live now. You can join the free list and we will send you the Online economy sheet when GTA VI Online opens. One email, no account, and no spam.</p>
+      </div>
+    </div>
+  </section>
+
+  </main>
+  <footer class="foot">
+    <p class="foot-links"><a href="/guide/">Guide</a> <a href="/new-players/">New players</a> <a href="/privacy/">Privacy</a> <a href="#faq">Questions</a> <a href="#report">Report a dodgy site</a></p>
+    <p>Unofficial player-made utility. Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto and related marks belong to their respective owners.</p>
+  </footer>
+</div>
+<script id="vice-ledger-js">
+(function () {
+  "use strict";
+
+  var API_BASE = "";
+  var CONTACT_EMAIL = "hello@viceledger.uk";
+  var META_CACHE_KEY = "vice_ledger_story_meta_v2";
+  var GOALS_STORE_KEY = "vice_ledger_story_goals_v2";
+  var STATE_KEY = "vice_ledger_state_v1";
+  var THEME_KEY = "vice_ledger_theme_v2";
+  var HINT_KEY = "vice_ledger_theme_hint_v1";
+
+  var DEFAULT_META = {
+    version: "2026.11.24",
+    banner: "Leonida Live Story Economy · Chapters 2 to 4",
+    default_bonus: 1,
+    businesses: [
+      {
+        id: "moses_ch2",
+        name: "Ch. 2 · Moses Car Fence",
+        badge: "Ch. 2 Starter",
+        note: "Port Gellhorn stolen cars ($1k-$3k each) with zero daily cap.",
+        cost: 0,
+        gross: 36000,
+        upkeep: 2000
+      },
+      {
+        id: "derby_ch2",
+        name: "Ch. 2 · Ambrosia Derby",
+        badge: "Ch. 2 Legal",
+        note: "Zero-heat legal raceway payouts ($3.8k-$6.3k) for Starlet Motel rent.",
+        cost: 0,
+        gross: 30000,
+        upkeep: 0
+      },
+      {
+        id: "yasmani_ch3",
+        name: "Ch. 3 · Yasmani Jewelry",
+        badge: "Ch. 3 Steady",
+        note: "Jewelry store cases ($10k-$25k) fenced cleanly through Yasmani.",
+        cost: 8000,
+        gross: 85000,
+        upkeep: 12750
+      },
+      {
+        id: "randy_ch3",
+        name: "Ch. 3 · Randy's Wish List",
+        badge: "Ch. 3 Top Pick",
+        note: "Cloned-key sports and exotic deliveries ($30k-$35k+) in mint condition.",
+        cost: 15000,
+        gross: 130000,
+        upkeep: 12000
+      },
+      {
+        id: "vaults_ch4",
+        name: "Ch. 4 · 8 Large Bank Vaults",
+        badge: "Ch. 4 Endgame",
+        note: "Security-van window vault breaches ($65k-$205k Marked Bills per bank).",
+        cost: 45000,
+        gross: 410000,
+        upkeep: 61500
+      }
+    ],
+    fences: [
+      { id: "yasmani", name: "Yasmani Jewelry Fence (15%)", cut: 15, gross: 22000, gear: 1000 },
+      { id: "vault_clean", name: "Ch. 4 Marked Bills Launderer (15%)", cut: 15, gross: 140000, gear: 4500 },
+      { id: "street_pawn", name: "Early Street Pawn (35% high cut)", cut: 35, gross: 18000, gear: 500 },
+      { id: "direct_car", name: "Randy / Moses Clean Car Buyer (0%)", cut: 0, gross: 35000, gear: 0 }
+    ],
+    vehicles: [
+      { id: "randy_exotic", name: "Randy Wish List - Mint Exotic (Ch. 3)", base: 35000 },
+      { id: "randy_sports", name: "Randy Wish List - Clean Sports (Ch. 3)", base: 30000 },
+      { id: "sec_van", name: "Armoured Bank Transport Haul (Ch. 4)", base: 65000 },
+      { id: "small_bank", name: "Small Branch Safe Run (Ch. 3)", base: 28000 },
+      { id: "pns_coupe", name: "Pay 'n' Spray - Untracked Coupe (Ch. 3)", base: 4000 },
+      { id: "moses_classic", name: "Moses Port Gellhorn - Clean Classic (Ch. 2)", base: 3000 },
+      { id: "moses_sedan", name: "Moses Port Gellhorn - Older Sedan (Ch. 2)", base: 1200 }
+    ],
+    mods: [
+      { id: "mint", name: "Undamaged Mint Delivery (+$0)", add: 0 },
+      { id: "cloned", name: "Cloned Fob + Tracker Bypassed (+$5,000)", add: 5000 },
+      { id: "scuffed", name: "Light Escape Scuffs (-$1,000)", add: -1000 },
+      { id: "heavy", name: "Smashed Glass / Smoke (-$2,500)", add: -2500 }
+    ],
+    goals: [
+      { id: "motel_gate", name: "Ch. 2 · Starlet Motel Story Rent Gate", cost: 2500, on: false },
+      { id: "car_tools", name: "Ch. 2 · Slim Jim & Car Entry Kit", cost: 3200, on: true },
+      { id: "jammer_kit", name: "Ch. 3 · Signal Cloner & Dye-Pack Jammer", cost: 18500, on: true },
+      { id: "getaway_bike", name: "Ch. 3 · Tuned Vault Getaway Bike", cost: 42000, on: true },
+      { id: "breach_kit", name: "Ch. 4 · Heavy Vest & Vault Breach Kit", cost: 45000, on: true },
+      { id: "safe_buffer", name: "Post-Story Leonida Safe House Reserve", cost: 250000, on: false }
+    ],
+    rp_servers: [
+      {
+        name: "Online Economy Sheet",
+        featured: true,
+        tags: ["Free", "When Online Opens"],
+        desc: "One email when GTA VI Online opens: day-one money runs, costs and payback times, worked out for you.",
+        status: "List open",
+        region: "Free"
+      },
+      {
+        name: "Live Story Fence & Vault Guide",
+        featured: false,
+        tags: ["Chapters 2-4", "Zero Ads"],
+        desc: "Moses car sales in Ch. 2, Yasmani jewelry and Randy's Wish List in Ch. 3, and 8 bank vaults in Ch. 4.",
+        status: "Live Story v1.0",
+        region: "PS5 / Xbox"
+      },
+      {
+        name: "Fair-Play Promise",
+        featured: false,
+        tags: ["No Ads", "No Trackers"],
+        desc: "No pay-to-win shops, no account sales and no real-money trading. Your numbers stay on your phone.",
+        status: "Always",
+        region: "Free"
+      }
+    ]
+  };
+
+  var meta = JSON.parse(JSON.stringify(DEFAULT_META));
+  var activeBizIdx = 3;
+  var activeFenceIdx = 1;
+  var activeNetPerHour = 118000;
+  var yourOffer = [{ vehId: "randy_sports", modId: "mint" }];
+  var theirOffer = [{ vehId: "randy_exotic", modId: "mint" }];
+
+  var CREW_ROLES = ["Host (Leader)", "Partner 2", "Crew 3", "Crew 4"];
+  var crewPreps = [3, 2, 2, 2];
+  var crewNames = ["", "", "", ""];
+  var lastSummaryText = "";
+  var lastSplitData = null;
+
+  var stateReady = false;
+  var readOnlyPreview = false;
+  var prePreviewState = null;
+  var saveTimer = 0;
+
+  function clampNum(v, min, max) {
+    var n = Number(v);
+    if (!isFinite(n)) n = min;
+    return Math.min(max, Math.max(min, n));
+  }
+
+  function fmtMoney(n) {
+    var rounded = Math.round(n);
+    var sign = rounded < 0 ? "-" : "";
+    return sign + "$" + Math.abs(rounded).toLocaleString("en-GB");
+  }
+
+  function el(tag, cls, text) {
+    var node = document.createElement(tag);
+    if (cls) node.className = cls;
+    if (text !== undefined && text !== null) node.textContent = text;
+    return node;
+  }
+
+  function playerLabel(idx, namesArr) {
+    var list = Array.isArray(namesArr) ? namesArr : crewNames;
+    var custom = String(list[idx] || "").trim();
+    return custom ? custom.slice(0, 28) : CREW_ROLES[idx];
+  }
+
+  // Theme picker: Dark syndicate terminal is default. Keeps Auto, Light, and Big Man working.
+  var themes = ["dark", "auto", "light", "bigman"];
+  var THEME_NAMES = { auto: "Auto", dark: "Dark", light: "Light", bigman: "Big Man" };
+  var THEME_COLORS = { auto: "#070B12", dark: "#070B12", light: "#EEF3F9", bigman: "#0B0F15" };
+  var themeBtn = document.getElementById("themeBtn");
+  var themeMenu = document.getElementById("themeMenu");
+  var themeWrap = document.getElementById("themeWrap");
+
+  function currentTheme() {
+    var t = document.documentElement.getAttribute("data-theme") || "dark";
+    return themes.indexOf(t) >= 0 ? t : "dark";
+  }
+
+  function applyTheme(t, save) {
+    if (themes.indexOf(t) < 0) t = "dark";
+    document.documentElement.setAttribute("data-theme", t);
+    var tc = document.querySelector('meta[name="theme-color"]');
+    if (tc) tc.setAttribute("content", THEME_COLORS[t] || "#070B12");
+    themeBtn.textContent = "Theme: " + THEME_NAMES[t];
+    themeMenu.querySelectorAll("[data-theme-pick]").forEach(function (btn) {
+      btn.setAttribute("aria-selected", btn.getAttribute("data-theme-pick") === t ? "true" : "false");
+    });
+    if (save) {
+      try { localStorage.setItem(THEME_KEY, t); } catch (e) {}
+    }
+  }
+
+  function hideHint() {
+    try { localStorage.setItem(HINT_KEY, "1"); } catch (e) {}
+    document.documentElement.classList.add("vl-hint-hid");
+  }
+
+  function setMenuOpen(open) {
+    themeWrap.classList.toggle("is-open", open);
+    themeBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    if (open) themeMenu.removeAttribute("hidden");
+    else themeMenu.setAttribute("hidden", "");
+  }
+
+  applyTheme(currentTheme(), false);
+  themeBtn.addEventListener("click", function (e) {
+    e.stopPropagation();
+    hideHint();
+    setMenuOpen(!themeWrap.classList.contains("is-open"));
+  });
+  themeMenu.addEventListener("click", function (e) {
+    var pick = e.target.closest("[data-theme-pick]");
+    if (!pick) return;
+    applyTheme(pick.getAttribute("data-theme-pick"), true);
+    setMenuOpen(false);
+  });
+  document.addEventListener("click", function (e) {
+    if (themeWrap.classList.contains("is-open") && !themeWrap.contains(e.target)) setMenuOpen(false);
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") setMenuOpen(false);
+  });
+
+  // Tab switcher
+  var tabBtns = document.querySelectorAll(".tab-btn");
+  var panes = document.querySelectorAll(".pane");
+  tabBtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var target = btn.getAttribute("data-tab");
+      tabBtns.forEach(function (b) { b.setAttribute("aria-selected", b === btn ? "true" : "false"); });
+      panes.forEach(function (p) { p.classList.toggle("active", p.id === target); });
+    });
+  });
+
+  // TAB 1: Story Chapter Runs
+  var bizCost = document.getElementById("bizCost");
+  var bizGross = document.getElementById("bizGross");
+  var bizUpkeep = document.getElementById("bizUpkeep");
+  var bizBonus = document.getElementById("bizBonus");
+
+  function renderBizPresets() {
+    var wrap = document.getElementById("bizPresets");
+    wrap.replaceChildren();
+    meta.businesses.forEach(function (b, idx) {
+      var chip = el("button", "chip", b.name);
+      chip.type = "button";
+      chip.setAttribute("aria-pressed", idx === activeBizIdx ? "true" : "false");
+      chip.addEventListener("click", function () {
+        if (readOnlyPreview) return;
+        activeBizIdx = idx;
+        bizCost.value = String(b.cost);
+        bizGross.value = String(b.gross);
+        bizUpkeep.value = String(b.upkeep);
+        document.getElementById("roiMethodNote").textContent = b.note || "";
+        renderBizPresets();
+        calcROI();
+        saveStateSoon();
+      });
+      wrap.appendChild(chip);
+    });
+  }
+
+  function calcROI() {
+    var cost = Math.max(0, Math.round(Number(bizCost.value) || 0));
+    var gross = Math.max(0, Math.round(Number(bizGross.value) || 0));
+    var upkeep = Math.max(0, Math.round(Number(bizUpkeep.value) || 0));
+    var mult = Number(bizBonus.value) || 1;
+    document.getElementById("bizBonusLbl").textContent = mult.toFixed(2) + "x";
+
+    var net = Math.round((gross * mult) - upkeep);
+    activeNetPerHour = Math.max(1, net);
+
+    document.getElementById("roiNetOut").textContent = fmtMoney(net);
+    document.getElementById("heroRateStat").textContent = fmtMoney(net) + "/hr";
+    document.getElementById("goalRateRef").textContent = fmtMoney(net) + "/hr";
+
+    var gradeEl = document.getElementById("roiGrade");
+    var activePreset = meta.businesses[activeBizIdx];
+    if (net <= 0) {
+      document.getElementById("roiBreakEven").textContent = "Losing cash";
+      gradeEl.textContent = "Net Loss";
+      gradeEl.className = "badge warn";
+    } else if (cost === 0) {
+      document.getElementById("roiBreakEven").textContent = "Immediate ($0 gear)";
+      gradeEl.textContent = activePreset ? activePreset.badge : "Zero Setup";
+      gradeEl.className = "badge win";
+    } else {
+      var hrs = cost / net;
+      document.getElementById("roiBreakEven").textContent = hrs.toFixed(1) + " hrs";
+      gradeEl.textContent = activePreset ? activePreset.badge : (hrs <= 1 ? "Fast Payback" : "Steady Run");
+      gradeEl.className = hrs <= 2 ? "badge win" : "badge";
+    }
+
+    document.getElementById("roiSessionOut").textContent = fmtMoney(net * 2);
+    document.getElementById("roiWeekOut").textContent = fmtMoney(net * 6);
+    calcGoalStack();
+  }
+
+  [bizCost, bizGross, bizUpkeep, bizBonus].forEach(function (inp) {
+    inp.addEventListener("input", calcROI);
+  });
+
+  // TAB 2: Fence Cuts, Marked Bills & Exact Whole-Dollar Crew Split
+  var haulGrossEl = document.getElementById("haulGross");
+  var fenceCutEl = document.getElementById("fenceCut");
+  var dyeLossEl = document.getElementById("dyeLoss");
+  var dyePresetsWrap = document.getElementById("dyePresets");
+  var haulGearEl = document.getElementById("haulGearCost");
+  var crewCountEl = document.getElementById("crewCount");
+  var crewPrepsWrap = document.getElementById("crewPrepsWrap");
+  var crewSplitBlock = document.getElementById("crewSplitBlock");
+
+  function syncDyeChips() {
+    var cur = String(Math.round(clampNum(dyeLossEl.value, 0, 50)));
+    dyePresetsWrap.querySelectorAll("[data-dye]").forEach(function (btn) {
+      btn.setAttribute("aria-pressed", btn.getAttribute("data-dye") === cur ? "true" : "false");
+    });
+  }
+
+  dyePresetsWrap.addEventListener("click", function (e) {
+    if (readOnlyPreview) return;
+    var btn = e.target.closest("[data-dye]");
+    if (!btn) return;
+    dyeLossEl.value = btn.getAttribute("data-dye");
+    syncDyeChips();
+    calcFenceAndSplits();
+    saveStateSoon();
+  });
+
+  function renderFencePresets() {
+    var wrap = document.getElementById("fencePresets");
+    wrap.replaceChildren();
+    (meta.fences || DEFAULT_META.fences).forEach(function (f, idx) {
+      var chip = el("button", "chip", f.name);
+      chip.type = "button";
+      chip.setAttribute("aria-pressed", idx === activeFenceIdx ? "true" : "false");
+      chip.addEventListener("click", function () {
+        if (readOnlyPreview) return;
+        activeFenceIdx = idx;
+        haulGrossEl.value = String(f.gross);
+        fenceCutEl.value = String(f.cut);
+        haulGearEl.value = String(f.gear);
+        renderFencePresets();
+        calcFenceAndSplits();
+        saveStateSoon();
+      });
+      wrap.appendChild(chip);
+    });
+  }
+
+  // Exact split engine: 15% floor + 5% largest-remainder units (= 100%), and exact integer-dollar
+  // Hamilton allocation (ties to Host index 0) so player cash shares always sum to cleanPool.
+  function computeSplit(opts) {
+    var gross = Math.max(0, Math.round(Number(opts.gross) || 0));
+    var dyePct = clampNum(opts.dyePct, 0, 50);
+    var fencePct = clampNum(opts.fencePct, 0, 50);
+    var gear = Math.max(0, Math.round(Number(opts.gear) || 0));
+    var count = Math.min(4, Math.max(1, Math.round(Number(opts.count) || 1)));
+    var preps = Array.isArray(opts.preps) ? opts.preps : crewPreps;
+    var names = Array.isArray(opts.names) ? opts.names : crewNames;
+
+    var dyeLossAmt = Math.round(gross * (dyePct / 100));
+    var surviving = Math.max(0, gross - dyeLossAmt);
+    var fenceFee = Math.round(surviving * (fencePct / 100));
+    var cleanPool = Math.max(0, surviving - fenceFee);
+    var netClean = cleanPool - gear;
+
+    var pcts = [];
+    if (count === 1) {
+      pcts = [100];
+    } else {
+      var minUnits = 3;
+      var remUnits = 20 - (count * minUnits);
+      var hostBoost = cleanPool > 0 ? Math.min(0.35, gear / cleanPool) * 10 : 0;
+      var weights = [];
+      var wSum = 0;
+      for (var i = 0; i < count; i++) {
+        var w = 1 + clampNum(preps[i], 0, 5) + (i === 0 ? hostBoost : 0);
+        weights.push(w);
+        wSum += w;
+      }
+      var rawUnits = weights.map(function (w) { return wSum > 0 ? (w / wSum) * remUnits : remUnits / count; });
+      var flrUnits = rawUnits.map(function (x) { return Math.floor(x); });
+      var leftUnits = remUnits - flrUnits.reduce(function (a, b) { return a + b; }, 0);
+      var unitOrder = rawUnits.map(function (x, idx) { return { idx: idx, r: x - flrUnits[idx] }; })
+        .sort(function (a, b) { return (b.r - a.r) || (a.idx - b.idx); });
+      for (var k = 0; k < leftUnits; k++) flrUnits[unitOrder[k].idx] += 1;
+      for (var u = 0; u < count; u++) pcts.push((minUnits + flrUnits[u]) * 5);
+    }
+
+    var baseShares = pcts.map(function (pct) { return Math.floor((cleanPool * pct) / 100); });
+    var remDollars = cleanPool - baseShares.reduce(function (a, b) { return a + b; }, 0);
+    var cashOrder = pcts.map(function (pct, idx) { return { idx: idx, rem: (cleanPool * pct) % 100 }; })
+      .sort(function (a, b) { return (b.rem - a.rem) || (a.idx - b.idx); });
+    for (var c = 0; c < remDollars; c++) baseShares[cashOrder[c].idx] += 1;
+
+    var rows = [];
+    var pctTotal = 0;
+    var grossTotal = 0;
+    var netTotal = 0;
+    for (var p = 0; p < count; p++) {
+      var gShare = baseShares[p];
+      var gDeduct = p === 0 ? gear : 0;
+      var nShare = gShare - gDeduct;
+      pctTotal += pcts[p];
+      grossTotal += gShare;
+      netTotal += nShare;
+      rows.push({
+        index: p,
+        role: CREW_ROLES[p],
+        name: playerLabel(p, names),
+        pct: pcts[p],
+        preps: Math.round(clampNum(preps[p], 0, 5)),
+        grossShare: gShare,
+        gearDeducted: gDeduct,
+        netShare: nShare
+      });
+    }
+
+    return {
+      gross: gross,
+      dyePct: dyePct,
+      dyeLossAmt: dyeLossAmt,
+      surviving: surviving,
+      fencePct: fencePct,
+      fenceFee: fenceFee,
+      cleanPool: cleanPool,
+      gear: gear,
+      netClean: netClean,
+      count: count,
+      rows: rows,
+      pctTotal: pctTotal,
+      grossShareTotal: grossTotal,
+      netShareTotal: netTotal
+    };
+  }
+function renderCrewSliders() {
+    var count = Math.min(4, Math.max(1, Number(crewCountEl.value) || 1));
+    crewPrepsWrap.replaceChildren();
+    crewPrepsWrap.classList.toggle("hide", count <= 1);
+    crewSplitBlock.classList.toggle("hide", count <= 1);
+    if (count <= 1) return;
+
+    for (var i = 0; i < count; i++) {
+      (function (idx) {
+        var box = el("div", "crew-row");
+        var head = el("div", "crew-head");
+        var valSpan = el("span", null, crewPreps[idx] + " setups helped");
+        head.appendChild(el("span", null, CREW_ROLES[idx]));
+        head.appendChild(valSpan);
+
+        var nameIn = el("input", "crew-name-in");
+        nameIn.type = "text";
+        nameIn.maxLength = 28;
+        nameIn.placeholder = "Optional handle (defaults to " + CREW_ROLES[idx] + ")";
+        nameIn.value = crewNames[idx] || "";
+        nameIn.setAttribute("aria-label", CREW_ROLES[idx] + " handle");
+        nameIn.addEventListener("input", function () {
+          if (readOnlyPreview) return;
+          crewNames[idx] = String(nameIn.value || "").slice(0, 28);
+          calcFenceAndSplits();
+          saveStateSoon();
+        });
+
+        var slider = el("input");
+        slider.type = "range";
+        slider.min = "0";
+        slider.max = "5";
+        slider.step = "1";
+        slider.value = String(crewPreps[idx]);
+        slider.setAttribute("aria-label", CREW_ROLES[idx] + " setup count");
+        slider.addEventListener("input", function () {
+          if (readOnlyPreview) return;
+          crewPreps[idx] = Number(slider.value);
+          valSpan.textContent = crewPreps[idx] + " setups helped";
+          calcFenceAndSplits();
+          saveStateSoon();
+        });
+
+        box.appendChild(head);
+        box.appendChild(nameIn);
+        box.appendChild(slider);
+        crewPrepsWrap.appendChild(box);
+      })(i);
+    }
+  }
+
+  function calcFenceAndSplits() {
+    var sp = computeSplit({
+      gross: haulGrossEl.value,
+      dyePct: dyeLossEl.value,
+      fencePct: fenceCutEl.value,
+      gear: haulGearEl.value,
+      count: crewCountEl.value,
+      preps: crewPreps,
+      names: crewNames
+    });
+    lastSplitData = sp;
+
+    document.getElementById("fenceCutLbl").textContent = sp.fencePct + "%";
+    document.getElementById("dyeLossLbl").textContent = sp.dyePct + "%";
+    syncDyeChips();
+
+    var keptPct = sp.gross > 0 ? Math.max(0, Math.round((sp.netClean / sp.gross) * 100)) : 0;
+    document.getElementById("fenceCleanOut").textContent = fmtMoney(sp.netClean);
+    document.getElementById("fenceDyeOut").textContent = sp.dyeLossAmt > 0 ? "-" + fmtMoney(sp.dyeLossAmt) : "$0";
+    document.getElementById("fenceSurvivingOut").textContent = fmtMoney(sp.surviving);
+    document.getElementById("fenceFeeOut").textContent = sp.fenceFee > 0 ? "-" + fmtMoney(sp.fenceFee) : "$0";
+    document.getElementById("fencePoolOut").textContent = fmtMoney(sp.cleanPool);
+    document.getElementById("fenceGearOut").textContent = sp.gear > 0 ? "-" + fmtMoney(sp.gear) : "$0";
+
+    var badge = document.getElementById("fenceBadge");
+    badge.textContent = keptPct + "% Kept Clean";
+    badge.className = keptPct >= 75 ? "badge win" : keptPct >= 55 ? "badge" : "badge warn";
+
+    var lines = [
+      "VICE LEDGER (viceledger.uk - 0 ads)",
+      "Gross Bag: " + fmtMoney(sp.gross) + " | Dye Loss: " + sp.dyePct + "% | Fence Cut: " + sp.fencePct + "%",
+      "Clean Pool: " + fmtMoney(sp.cleanPool) + " | Setup & Gear: " + fmtMoney(sp.gear) + " | Net Clean: " + fmtMoney(sp.netClean)
+    ];
+
+    var resBox = document.getElementById("splitResults");
+    resBox.replaceChildren();
+    crewSplitBlock.classList.toggle("hide", sp.count <= 1);
+
+    if (sp.count > 1) {
+      sp.rows.forEach(function (r, p) {
+        var row = el("div", p === 0 ? "kv-row first" : "kv-row");
+        row.appendChild(el("span", null, r.name + " (" + r.pct + "%)"));
+        row.appendChild(el("strong", null, p === 0 && sp.gear > 0
+          ? fmtMoney(r.grossShare) + " (" + fmtMoney(r.netShare) + " net)"
+          : fmtMoney(r.grossShare)));
+        resBox.appendChild(row);
+        lines.push(r.name + " (" + r.pct + "%): " + fmtMoney(r.grossShare) + (p === 0 && sp.gear > 0 ? " (" + fmtMoney(r.netShare) + " net after gear)" : ""));
+      });
+      var totRow = el("div", "kv-row tight-bottom");
+      totRow.appendChild(el("span", null, "Total (" + sp.pctTotal + "%)"));
+      totRow.appendChild(el("strong", null, fmtMoney(sp.grossShareTotal) + " pool"));
+      resBox.appendChild(totRow);
+    } else {
+      var solo = sp.rows[0];
+      lines.push(solo.name + " (100%): " + fmtMoney(solo.grossShare) + (sp.gear > 0 ? " (" + fmtMoney(solo.netShare) + " net after gear)" : ""));
+    }
+
+    lastSummaryText = lines.join("\n");
+    lastSplitData.summaryText = lastSummaryText;
+  }
+
+  crewCountEl.addEventListener("change", function () {
+    renderCrewSliders();
+    calcFenceAndSplits();
+  });
+  [haulGrossEl, fenceCutEl, dyeLossEl, haulGearEl].forEach(function (inp) {
+    inp.addEventListener("input", calcFenceAndSplits);
+    inp.addEventListener("change", calcFenceAndSplits);
+  });
+
+  document.getElementById("copySplitBtn").addEventListener("click", function () {
+    var btn = this;
+    if (!navigator.clipboard || !lastSummaryText) return;
+    navigator.clipboard.writeText(lastSummaryText).then(function () {
+      btn.textContent = "Copied Summary";
+      setTimeout(function () { btn.textContent = "Copy Clean Haul Summary"; }, 2000);
+    }).catch(function () {});
+  });
+
+  // TAB 3: Car Fence & Swap Checker
+  function findVeh(id) {
+    return meta.vehicles.find(function (v) { return v.id === id; }) || meta.vehicles[0];
+  }
+  function findMod(id) {
+    return meta.mods.find(function (m) { return m.id === id; }) || meta.mods[0];
+  }
+
+  function renderSwapSide(listArr, containerId) {
+    var box = document.getElementById(containerId);
+    box.replaceChildren();
+    listArr.forEach(function (slot, idx) {
+      var wrap = el("div", "swap-slot");
+
+      var vSel = el("select");
+      vSel.setAttribute("aria-label", "Car or haul item");
+      meta.vehicles.forEach(function (v) {
+        var o = el("option", null, v.name + " (" + fmtMoney(v.base) + ")");
+        o.value = v.id;
+        if (v.id === slot.vehId) o.selected = true;
+        vSel.appendChild(o);
+      });
+      vSel.addEventListener("change", function () {
+        if (readOnlyPreview) return;
+        slot.vehId = vSel.value;
+        renderSwapAll();
+      });
+
+      var mSel = el("select");
+      mSel.setAttribute("aria-label", "Delivery condition or fob status");
+      meta.mods.forEach(function (m) {
+        var o = el("option", null, m.name);
+        o.value = m.id;
+        if (m.id === slot.modId) o.selected = true;
+        mSel.appendChild(o);
+      });
+      mSel.addEventListener("change", function () {
+        if (readOnlyPreview) return;
+        slot.modId = mSel.value;
+        renderSwapAll();
+      });
+
+      var itemVal = Math.max(0, findVeh(slot.vehId).base + findMod(slot.modId).add);
+      var foot = el("div", "swap-slot-foot");
+      foot.appendChild(el("strong", null, "Fence value: " + fmtMoney(itemVal)));
+
+      var rm = el("button", "rm-slot", "Remove");
+      rm.type = "button";
+      rm.addEventListener("click", function () {
+        if (readOnlyPreview) return;
+        listArr.splice(idx, 1);
+        renderSwapAll();
+      });
+      foot.appendChild(rm);
+
+      wrap.appendChild(vSel);
+      wrap.appendChild(mSel);
+      wrap.appendChild(foot);
+      box.appendChild(wrap);
+    });
+  }
+
+  function sideValue(listArr, cashInputId) {
+    var sum = Math.max(0, Math.round(Number(document.getElementById(cashInputId).value) || 0));
+    listArr.forEach(function (s) {
+      sum += Math.max(0, findVeh(s.vehId).base + findMod(s.modId).add);
+    });
+    return sum;
+  }
+
+  function calcSwapVerdict() {
+    var yours = sideValue(yourOffer, "yourCashAdd");
+    var theirs = sideValue(theirOffer, "theirCashAdd");
+    document.getElementById("yourTotalOut").textContent = fmtMoney(yours);
+    document.getElementById("theirTotalOut").textContent = fmtMoney(theirs);
+
+    var diff = theirs - yours;
+    var base = Math.max(yours, theirs, 1);
+    var spreadPct = Math.abs(diff) / base;
+
+    var titleEl = document.getElementById("swapVerdictTitle");
+    var badgeEl = document.getElementById("swapVerdictBadge");
+
+    if (spreadPct <= 0.05) {
+      titleEl.textContent = "Even Match - Within 5%";
+      badgeEl.textContent = "Difference: " + (diff >= 0 ? "+" : "") + fmtMoney(diff);
+      badgeEl.className = "badge";
+    } else if (diff > 0) {
+      titleEl.textContent = "Side B Pays More";
+      badgeEl.textContent = "+" + fmtMoney(diff) + " higher on Side B";
+      badgeEl.className = "badge win";
+    } else {
+      titleEl.textContent = "Side A Pays More";
+      badgeEl.textContent = "+" + fmtMoney(Math.abs(diff)) + " higher on Side A";
+      badgeEl.className = "badge warn";
+    }
+  }
+
+  function renderSwapAll(skipSave) {
+    renderSwapSide(yourOffer, "yourSwapList");
+    renderSwapSide(theirOffer, "theirSwapList");
+    calcSwapVerdict();
+    if (!skipSave) saveStateSoon();
+  }
+
+  document.getElementById("addYourItemBtn").addEventListener("click", function () {
+    if (readOnlyPreview) return;
+    if (yourOffer.length < 4) {
+      yourOffer.push({ vehId: meta.vehicles[0].id, modId: meta.mods[0].id });
+      renderSwapAll();
+    }
+  });
+  document.getElementById("addTheirItemBtn").addEventListener("click", function () {
+    if (readOnlyPreview) return;
+    if (theirOffer.length < 4) {
+      theirOffer.push({ vehId: meta.vehicles[0].id, modId: meta.mods[0].id });
+      renderSwapAll();
+    }
+  });
+  document.getElementById("yourCashAdd").addEventListener("input", calcSwapVerdict);
+  document.getElementById("theirCashAdd").addEventListener("input", calcSwapVerdict);
+
+  // TAB 4: Persistent Story Bankroll Checklist
+  function loadSavedGoals() {
+    try {
+      var saved = JSON.parse(localStorage.getItem(GOALS_STORE_KEY) || "null");
+      if (saved && typeof saved === "object") {
+        meta.goals.forEach(function (g) {
+          if (typeof saved[g.id] === "boolean") g.on = saved[g.id];
+        });
+      }
+    } catch (e) {}
+  }
+
+  function saveGoals() {
+    if (readOnlyPreview) return;
+    try {
+      var map = {};
+      meta.goals.forEach(function (g) { map[g.id] = Boolean(g.on); });
+      localStorage.setItem(GOALS_STORE_KEY, JSON.stringify(map));
+    } catch (e) {}
+  }
+
+  function renderGoalItems() {
+    var wrap = document.getElementById("goalChecklist");
+    wrap.replaceChildren();
+    meta.goals.forEach(function (item) {
+      var lbl = el("label", "chk-card");
+      var left = el("span", "chk-left");
+      var chk = el("input");
+      chk.type = "checkbox";
+      chk.checked = Boolean(item.on);
+      chk.addEventListener("change", function () {
+        if (readOnlyPreview) { chk.checked = Boolean(item.on); return; }
+        item.on = chk.checked;
+        saveGoals();
+        saveStateSoon();
+        calcGoalStack();
+      });
+      left.appendChild(chk);
+      left.appendChild(el("span", null, item.name));
+      lbl.appendChild(left);
+      lbl.appendChild(el("strong", null, fmtMoney(item.cost)));
+      wrap.appendChild(lbl);
+    });
+  }
+
+  function calcGoalStack() {
+    var total = 0;
+    meta.goals.forEach(function (it) { if (it.on) total += it.cost; });
+    var hrs = total === 0 ? 0 : total / Math.max(1, activeNetPerHour);
+    var evenings = total === 0 ? 0 : Math.max(1, Math.ceil(hrs / 2));
+
+    document.getElementById("goalTotalOut").textContent = fmtMoney(total);
+    document.getElementById("goalHoursOut").textContent = hrs.toFixed(1) + " hrs";
+    document.getElementById("heroGoalHours").textContent = hrs.toFixed(1) + " hrs";
+    document.getElementById("goalDaysOut").textContent =
+      evenings === 0 ? "All funded" : evenings + (evenings === 1 ? " evening" : " evenings");
+  }
+
+  // TAB 5: Free Online sheet cards & waitlist mailto
+  function renderRPDirectory() {
+    var grid = document.getElementById("rpDirectoryGrid");
+    grid.replaceChildren();
+    meta.rp_servers.forEach(function (srv) {
+      var card = el("article", srv.featured ? "rp-card featured" : "rp-card");
+      var top = el("div");
+      var tags = el("div", "tag-row");
+      (srv.tags || []).forEach(function (t, idx) {
+        tags.appendChild(el("span", srv.featured && idx === 0 ? "badge pink" : "badge", t));
+      });
+      top.appendChild(tags);
+      top.appendChild(el("h3", null, srv.name));
+      top.appendChild(el("p", null, srv.desc));
+      var foot = el("div", "kv-row tight-bottom");
+      foot.appendChild(el("span", null, srv.status));
+      foot.appendChild(el("strong", null, srv.region));
+      card.appendChild(top);
+      card.appendChild(foot);
+      grid.appendChild(card);
+    });
+  }
+
+  var wlForm = document.getElementById("waitlistForm");
+  var wlNotice = document.getElementById("wlNotice");
+  wlForm.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var email = document.getElementById("wlEmail").value.trim();
+    var name = document.getElementById("wlName").value.trim();
+    if (!email || email.indexOf("@") < 1 || email.indexOf(".") < 3) {
+      wlNotice.textContent = "Please enter a valid email address.";
+      wlNotice.classList.remove("hide");
+      return;
+    }
+    var subject = encodeURIComponent("[Vice Ledger] Free GTA VI Online Economy Sheet");
+    var body = encodeURIComponent(
+      "Please send me the free Vice Ledger Online economy sheet when GTA VI Online opens.\n\n" +
+      (name ? "Crew / Handle: " + name + "\n" : "") +
+      "Email: " + email + "\n"
+    );
+    wlNotice.textContent = "Opening your email app to send your request straight to Vice Ledger (zero middleman trackers).";
+    wlNotice.classList.remove("hide");
+    window.location.href = "mailto:" + CONTACT_EMAIL + "?subject=" + subject + "&body=" + body;
+  });
+
+  // Private dodgy-site report (same-origin POST /api/form)
+  var reportForm = document.getElementById("reportForm");
+  if (reportForm) {
+    reportForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var notice = document.getElementById("reportNotice");
+      var btn = document.getElementById("reportSubmit");
+      var site = (document.getElementById("reportUrl").value || "").trim();
+      var what = (document.getElementById("reportWhat").value || "").trim();
+      var email = (document.getElementById("reportEmail").value || "").trim();
+      function say(ok, msg) {
+        notice.textContent = msg;
+        notice.classList.remove("hide");
+        notice.classList.toggle("err", !ok);
+      }
+      if (!site || !what) { say(false, "Please add the site's web address and a few words about what happened."); return; }
+      if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { say(false, "That email address does not look right. You can leave it blank if you do not want a reply."); return; }
+      var fd = new FormData(reportForm);
+      btn.disabled = true;
+      say(true, "Sending...");
+      fetch("/api/form", { method: "POST", body: fd, credentials: "same-origin" })
+        .then(function (res) { return res.json().then(function (j) { return { ok: res.ok && j && j.ok, msg: (j && j.message) || "" }; }).catch(function () { return { ok: false, msg: "" }; }); })
+        .then(function (r) {
+          if (r.ok) {
+            reportForm.reset();
+            say(true, r.msg || "Thanks. We've got that, and it stays private.");
+          } else {
+            say(false, r.msg || "Sorry, that did not send. Please try again in a minute.");
+          }
+        })
+        .catch(function () { say(false, "Sorry, that did not send. Please try again in a minute."); })
+        .finally(function () { btn.disabled = false; });
+    });
+  }
+
+  // Local state persistence & zero-contact share payloads
+  var SAVE_IDS = ["bizCost", "bizGross", "bizUpkeep", "bizBonus", "haulGross", "fenceCut", "dyeLoss", "haulGearCost", "crewCount", "yourCashAdd", "theirCashAdd", "wlName", "wlEmail"];
+  var SHARE_IDS = ["bizCost", "bizGross", "bizUpkeep", "bizBonus", "haulGross", "fenceCut", "dyeLoss", "haulGearCost", "crewCount", "yourCashAdd", "theirCashAdd"];
+
+  function buildStateFromIds(idList) {
+    var inputs = {};
+    idList.forEach(function (id) {
+      var n = document.getElementById(id);
+      if (n) inputs[id] = String(n.value).slice(0, 200);
+    });
+    var goals = {};
+    meta.goals.forEach(function (g) { goals[g.id] = Boolean(g.on); });
+    return {
+      inputs: inputs,
+      biz: activeBizIdx,
+      fence: activeFenceIdx,
+      yours: yourOffer.map(function (o) { return { vehId: o.vehId, modId: o.modId }; }),
+      theirs: theirOffer.map(function (o) { return { vehId: o.vehId, modId: o.modId }; }),
+      crew: crewPreps.slice(0, 4),
+      crewNames: crewNames.slice(0, 4).map(function (s) { return String(s || "").slice(0, 28); }),
+      goals: goals
+    };
+  }
+
+  function collectState() { return buildStateFromIds(SAVE_IDS); }
+  function collectShareState() { return buildStateFromIds(SHARE_IDS); }
+
+  function saveStateNow() {
+    if (!stateReady || readOnlyPreview) return;
+    try { localStorage.setItem(STATE_KEY, JSON.stringify(collectState())); } catch (e) {}
+  }
+
+  function saveStateSoon() {
+    if (!stateReady || readOnlyPreview) return;
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(saveStateNow, 250);
+  }
+
+  function hasId(list, id) {
+    return list.some(function (x) { return x.id === id; });
+  }
+
+  function cleanOffer(arr) {
+    if (!Array.isArray(arr)) return null;
+    var out = [];
+    arr.slice(0, 4).forEach(function (o) {
+      if (o && typeof o === "object" && typeof o.vehId === "string" && typeof o.modId === "string" &&
+          hasId(meta.vehicles, o.vehId) && hasId(meta.mods, o.modId)) {
+        out.push({ vehId: o.vehId, modId: o.modId });
+      }
+    });
+    return out;
+  }
+
+  function applyState(st, opts) {
+    if (!st || typeof st !== "object" || Array.isArray(st)) return false;
+    var memoryOnly = Boolean(opts && opts.memoryOnly);
+    var allowContact = !(opts && opts.stripContact);
+    var allowedIds = allowContact ? SAVE_IDS : SHARE_IDS;
+    var used = false;
+
+    if (st.inputs && typeof st.inputs === "object") {
+      allowedIds.forEach(function (id) {
+        var v = st.inputs[id], n = document.getElementById(id);
+        if (!n || typeof v !== "string" || v.length > 200) return;
+        if (n.tagName === "SELECT") {
+          if (Array.prototype.some.call(n.options, function (o) { return o.value === v; })) { n.value = v; used = true; }
+        } else if (n.type === "number" || n.type === "range") {
+          var num = Number(v);
+          if (v !== "" && isFinite(num)) {
+            if (n.min !== "" && num < Number(n.min)) num = Number(n.min);
+            if (n.max !== "" && num > Number(n.max)) num = Number(n.max);
+            n.value = String(num);
+            used = true;
+          }
+        } else {
+          n.value = v;
+          used = true;
+        }
+      });
+    }
+
+    var bIdx = Number(st.biz);
+    if (Number.isInteger(bIdx) && bIdx >= 0 && bIdx < meta.businesses.length) {
+      activeBizIdx = bIdx;
+      document.getElementById("roiMethodNote").textContent = meta.businesses[bIdx].note || "";
+      used = true;
+    }
+    var fList = meta.fences || DEFAULT_META.fences;
+    var fIdx = Number(st.fence);
+    if (Number.isInteger(fIdx) && fIdx >= 0 && fIdx < fList.length) { activeFenceIdx = fIdx; used = true; }
+    var y = cleanOffer(st.yours), t = cleanOffer(st.theirs);
+    if (y) { yourOffer = y; used = true; }
+    if (t) { theirOffer = t; used = true; }
+    if (Array.isArray(st.crew)) {
+      st.crew.slice(0, 4).forEach(function (c, i) {
+        var n = Number(c);
+        if (Number.isInteger(n) && n >= 0 && n <= 5) crewPreps[i] = n;
+      });
+      used = true;
+    }
+    if (Array.isArray(st.crewNames)) {
+      crewNames = ["", "", "", ""];
+      st.crewNames.slice(0, 4).forEach(function (nm, i) {
+        if (typeof nm === "string") crewNames[i] = nm.trim().slice(0, 28);
+      });
+      used = true;
+    }
+    if (st.goals && typeof st.goals === "object") {
+      meta.goals.forEach(function (g) {
+        if (typeof st.goals[g.id] === "boolean") g.on = st.goals[g.id];
+      });
+      if (!memoryOnly) saveGoals();
+      used = true;
+    }
+    return used;
+  }
+
+  function loadState() {
+    try { applyState(JSON.parse(localStorage.getItem(STATE_KEY) || "null")); } catch (e) {}
+  }
+
+  function renderEverything(skipSave) {
+    renderBizPresets();
+    renderFencePresets();
+    renderCrewSliders();
+    renderGoalItems();
+    renderSwapAll(Boolean(skipSave));
+    renderRPDirectory();
+    calcROI();
+    calcFenceAndSplits();
+  }
+
+  function setReadOnlyMode(on) {
+    readOnlyPreview = Boolean(on);
+    document.body.classList.toggle("vl-readonly", readOnlyPreview);
+  }
+
+  document.addEventListener("input", function (e) {
+    if (e.target && e.target.closest && e.target.closest("#saveCard, #report")) return;
+    saveStateSoon();
+  }, true);
+  document.addEventListener("change", function (e) {
+    if (e.target && e.target.closest && e.target.closest("#saveCard, #report")) return;
+    saveStateSoon();
+  }, true);
+  window.addEventListener("pagehide", saveStateNow);
+
+  window.ViceLedgerData = Object.freeze({
+    exportSave: function () {
+      return { app: "vice-ledger", v: 1, saved: new Date().toISOString(), state: collectState() };
+    },
+    importSave: function (obj) {
+      if (!obj || typeof obj !== "object" || obj.app !== "vice-ledger" || obj.v !== 1) return false;
+      setReadOnlyMode(false);
+      prePreviewState = null;
+      if (!applyState(obj.state)) return false;
+      renderEverything(true);
+      saveGoals();
+      saveStateNow();
+      return true;
+    },
+    exportShareState: function () {
+      return collectShareState();
+    },
+    hasLocalLedger: function () {
+      try {
+        return Boolean(localStorage.getItem(STATE_KEY) || localStorage.getItem(GOALS_STORE_KEY));
+      } catch (e) {
+        return false;
+      }
+    },
+    isReadOnly: function () {
+      return readOnlyPreview;
+    },
+    previewSharedState: function (st) {
+      if (!prePreviewState) prePreviewState = collectState();
+      setReadOnlyMode(true);
+      if (!applyState(st, { memoryOnly: true, stripContact: true })) {
+        setReadOnlyMode(false);
+        return false;
+      }
+      renderEverything(true);
+      return true;
+    },
+    commitSharedState: function () {
+      if (!readOnlyPreview) return false;
+      setReadOnlyMode(false);
+      prePreviewState = null;
+      saveGoals();
+      saveStateNow();
+      return true;
+    },
+    exitSharedPreview: function () {
+      setReadOnlyMode(false);
+      if (prePreviewState) {
+        applyState(prePreviewState, { memoryOnly: true });
+        prePreviewState = null;
+        renderEverything(true);
+      }
+    },
+    getSplitSnapshot: function () {
+      return lastSplitData ? JSON.parse(JSON.stringify(lastSplitData)) : computeSplit({
+        gross: haulGrossEl.value,
+        dyePct: dyeLossEl.value,
+        fencePct: fenceCutEl.value,
+        gear: haulGearEl.value,
+        count: crewCountEl.value,
+        preps: crewPreps,
+        names: crewNames
+      });
+    },
+    computeSplit: computeSplit,
+    clearAll: function () {
+      stateReady = false;
+      setReadOnlyMode(false);
+      clearTimeout(saveTimer);
+      try {
+        [STATE_KEY, GOALS_STORE_KEY, META_CACHE_KEY, THEME_KEY, "vice_ledger_theme_v1", HINT_KEY, "vice_ledger_age_v1", "vice_ledger_quote_v1"].forEach(function (k) {
+          localStorage.removeItem(k);
+        });
+      } catch (e) {}
+    }
+  });
+
+  loadSavedGoals();
+  loadState();
+  prePreviewState = collectState();
+  if (window.location.hash && window.location.hash.indexOf("#vl1.") === 0) {
+    setReadOnlyMode(true);
+  }
+  renderEverything(true);
+  stateReady = true;
+})();
+</script>
+<script src="/vl-app.js" defer></script>
+</body>
+</html>
